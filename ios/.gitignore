@@ -1,0 +1,13 @@
+# SwiftPM / Xcode
+.build/
+.swiftpm/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+build/
+
+# Personal CantoDict pack: personal use only, never published
+CantoCompanion/Resources/Content/cantodict-personal.json
+
+# Book-derived content: personal, never published
+CantoCompanion/Resources/Content/book.json
