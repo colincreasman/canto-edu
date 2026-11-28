@@ -1,0 +1,476 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		01A8FCFBB14DE5607CFE2635 /* FamilyAndSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F317F2F64BDB3423EF55403 /* FamilyAndSettings.swift */; };
+		36E7C8FD1DE92E7772CA874C /* CantoCompanionApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E173F898BCADFFF7475D7EC1 /* CantoCompanionApp.swift */; };
+		480E604CFC29FFDEE7BFEA3A /* CantoKit in Frameworks */ = {isa = PBXBuildFile; productRef = E0E94D8022654D8446EAFFB9 /* CantoKit */; };
+		5A468EC9A614482FB05A6748 /* TodayAndPractice.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5871EB1EE311713C147645B0 /* TodayAndPractice.swift */; };
+		6638F4A170D12AAE4242E88A /* Snapshots.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9CD191A2C8B7E2A253FE1B90 /* Snapshots.swift */; };
+		6E2162D644EC69009DA15B25 /* Content in Resources */ = {isa = PBXBuildFile; fileRef = BA4AD07BF5829ADEB52F025F /* Content */; };
+		8E12F477E2BE1EB1B909B453 /* LearnViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 54AF252B6D44671E0FA55F1F /* LearnViews.swift */; };
+		99C69B7675DDE58969405ED3 /* ToneViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = D061623501CBCF638C3C4615 /* ToneViews.swift */; };
+		9D54794E267A55CCB8DE995E /* Settings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 86D874F00A8AAA93816852E5 /* Settings.swift */; };
+		A4C37DB27A6DB7A8C42EBA6A /* PhraseDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB34958C37638215E8F082A6 /* PhraseDetailView.swift */; };
+		A736172CD96917E528B86706 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 353505217B95AE8E9442C0C9 /* Assets.xcassets */; };
+		B28BED014501D04EC2373918 /* PitchAndChecks.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15AD71BBB3B34EEA928F9396 /* PitchAndChecks.swift */; };
+		BD7F3DBB9454B5FB39598587 /* PhraseViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = D04FFFC4A02396AE96C58CBB /* PhraseViews.swift */; };
+		CD90DFFF2D52DC10920C6855 /* LabViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D6AB6F1C9A1436AA7B8FBC2 /* LabViews.swift */; };
+		D316330D5AD8D01E39E06DAD /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF145CEB8175F92CFC4955EF /* AppModel.swift */; };
+		D64880D84CC182DCAAD8B581 /* Speech.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A49E6E97B35D9F38B0722C9 /* Speech.swift */; };
+		E982FEB94A53F26E65FFE42A /* Jyutping.swift in Sources */ = {isa = PBXBuildFile; fileRef = E054CDE52FFB2F79E7FBB12F /* Jyutping.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		15AD71BBB3B34EEA928F9396 /* PitchAndChecks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PitchAndChecks.swift; sourceTree = "<group>"; };
+		1A49E6E97B35D9F38B0722C9 /* Speech.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Speech.swift; sourceTree = "<group>"; };
+		2D6AB6F1C9A1436AA7B8FBC2 /* LabViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LabViews.swift; sourceTree = "<group>"; };
+		353505217B95AE8E9442C0C9 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		4926F7B123E553EA94A4BF48 /* CantoCompanion.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = CantoCompanion.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		54AF252B6D44671E0FA55F1F /* LearnViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LearnViews.swift; sourceTree = "<group>"; };
+		5871EB1EE311713C147645B0 /* TodayAndPractice.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayAndPractice.swift; sourceTree = "<group>"; };
+		86D874F00A8AAA93816852E5 /* Settings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Settings.swift; sourceTree = "<group>"; };
+		8F317F2F64BDB3423EF55403 /* FamilyAndSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FamilyAndSettings.swift; sourceTree = "<group>"; };
+		9CD191A2C8B7E2A253FE1B90 /* Snapshots.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Snapshots.swift; sourceTree = "<group>"; };
+		BA4AD07BF5829ADEB52F025F /* Content */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Content; path = CantoCompanion/Resources/Content; sourceTree = SOURCE_ROOT; };
+		D04FFFC4A02396AE96C58CBB /* PhraseViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhraseViews.swift; sourceTree = "<group>"; };
+		D061623501CBCF638C3C4615 /* ToneViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToneViews.swift; sourceTree = "<group>"; };
+		D37228E6EDF40D761CA4B266 /* CantoKit */ = {isa = PBXFileReference; lastKnownFileType = folder; name = CantoKit; path = CantoKit; sourceTree = SOURCE_ROOT; };
+		DF145CEB8175F92CFC4955EF /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		E054CDE52FFB2F79E7FBB12F /* Jyutping.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Jyutping.swift; sourceTree = "<group>"; };
+		E173F898BCADFFF7475D7EC1 /* CantoCompanionApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CantoCompanionApp.swift; sourceTree = "<group>"; };
+		EB34958C37638215E8F082A6 /* PhraseDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhraseDetailView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B04A537A5F970249B817EF4D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				480E604CFC29FFDEE7BFEA3A /* CantoKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		01FC6EEFD7BCBB90CA18F2DB /* App */ = {
+			isa = PBXGroup;
+			children = (
+				DF145CEB8175F92CFC4955EF /* AppModel.swift */,
+				E173F898BCADFFF7475D7EC1 /* CantoCompanionApp.swift */,
+				86D874F00A8AAA93816852E5 /* Settings.swift */,
+				9CD191A2C8B7E2A253FE1B90 /* Snapshots.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		11E5CD41BBF5C21D51E1AF58 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				E054CDE52FFB2F79E7FBB12F /* Jyutping.swift */,
+				EB34958C37638215E8F082A6 /* PhraseDetailView.swift */,
+				D04FFFC4A02396AE96C58CBB /* PhraseViews.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		30B8204D337F2436E6516611 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				01FC6EEFD7BCBB90CA18F2DB /* App */,
+				7014A3C6E6CC8766CE907C34 /* Audio */,
+				11E5CD41BBF5C21D51E1AF58 /* Components */,
+				4555B31A90DF88294516D067 /* Views */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		36EC74FD3B96C363C31D2AE0 = {
+			isa = PBXGroup;
+			children = (
+				E8CED95AA6558582169B2B77 /* CantoCompanion */,
+				6920F12B4F48BF591DBDBC3F /* Packages */,
+				4CB38E740B7A273E2605FBB1 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		3929132341308AA0FC3D88B5 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				353505217B95AE8E9442C0C9 /* Assets.xcassets */,
+				BA4AD07BF5829ADEB52F025F /* Content */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		4555B31A90DF88294516D067 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				8F317F2F64BDB3423EF55403 /* FamilyAndSettings.swift */,
+				2D6AB6F1C9A1436AA7B8FBC2 /* LabViews.swift */,
+				54AF252B6D44671E0FA55F1F /* LearnViews.swift */,
+				5871EB1EE311713C147645B0 /* TodayAndPractice.swift */,
+				D061623501CBCF638C3C4615 /* ToneViews.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		4CB38E740B7A273E2605FBB1 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				4926F7B123E553EA94A4BF48 /* CantoCompanion.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		6920F12B4F48BF591DBDBC3F /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				D37228E6EDF40D761CA4B266 /* CantoKit */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		7014A3C6E6CC8766CE907C34 /* Audio */ = {
+			isa = PBXGroup;
+			children = (
+				15AD71BBB3B34EEA928F9396 /* PitchAndChecks.swift */,
+				1A49E6E97B35D9F38B0722C9 /* Speech.swift */,
+			);
+			path = Audio;
+			sourceTree = "<group>";
+		};
+		E8CED95AA6558582169B2B77 /* CantoCompanion */ = {
+			isa = PBXGroup;
+			children = (
+				3929132341308AA0FC3D88B5 /* Resources */,
+				30B8204D337F2436E6516611 /* Sources */,
+			);
+			path = CantoCompanion;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F9CDB964326296D5B79FEE30 /* CantoCompanion */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3B4D19B8E9095DC6FBA852E3 /* Build configuration list for PBXNativeTarget "CantoCompanion" */;
+			buildPhases = (
+				2364F3230DE2A18F4AAA4B9D /* Export content from the book */,
+				00B1F676D146C270E11AE20A /* Sources */,
+				E6A7EA4A78D3B55E63F91E49 /* Resources */,
+				B04A537A5F970249B817EF4D /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CantoCompanion;
+			packageProductDependencies = (
+				E0E94D8022654D8446EAFFB9 /* CantoKit */,
+			);
+			productName = CantoCompanion;
+			productReference = 4926F7B123E553EA94A4BF48 /* CantoCompanion.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A40CB09F872AFDE1CF2BAE37 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					F9CDB964326296D5B79FEE30 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = FC237D556AF2D12F8FC93FB1 /* Build configuration list for PBXProject "CantoCompanion" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 36EC74FD3B96C363C31D2AE0;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				5A4EAEBA106B07FE8B776AD3 /* XCLocalSwiftPackageReference "CantoKit" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 4CB38E740B7A273E2605FBB1 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F9CDB964326296D5B79FEE30 /* CantoCompanion */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		E6A7EA4A78D3B55E63F91E49 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A736172CD96917E528B86706 /* Assets.xcassets in Resources */,
+				6E2162D644EC69009DA15B25 /* Content in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		2364F3230DE2A18F4AAA4B9D /* Export content from the book */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Export content from the book";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "# Refreshes core.json, plus book.json and the personal CantoDict pack when the\n# local manuscript and cache exist. Falls back to the committed core.json.\nREPO=\"$SRCROOT/..\"\nPY=/usr/bin/python3\n[ -x \"$REPO/.venv/bin/python\" ] && PY=\"$REPO/.venv/bin/python\"\n\"$PY\" \"$SRCROOT/scripts/export_content.py\" || echo \"warning: content export failed; using existing JSON\"\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		00B1F676D146C270E11AE20A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D316330D5AD8D01E39E06DAD /* AppModel.swift in Sources */,
+				36E7C8FD1DE92E7772CA874C /* CantoCompanionApp.swift in Sources */,
+				01A8FCFBB14DE5607CFE2635 /* FamilyAndSettings.swift in Sources */,
+				E982FEB94A53F26E65FFE42A /* Jyutping.swift in Sources */,
+				CD90DFFF2D52DC10920C6855 /* LabViews.swift in Sources */,
+				8E12F477E2BE1EB1B909B453 /* LearnViews.swift in Sources */,
+				A4C37DB27A6DB7A8C42EBA6A /* PhraseDetailView.swift in Sources */,
+				BD7F3DBB9454B5FB39598587 /* PhraseViews.swift in Sources */,
+				B28BED014501D04EC2373918 /* PitchAndChecks.swift in Sources */,
+				9D54794E267A55CCB8DE995E /* Settings.swift in Sources */,
+				6638F4A170D12AAE4242E88A /* Snapshots.swift in Sources */,
+				D64880D84CC182DCAAD8B581 /* Speech.swift in Sources */,
+				5A468EC9A614482FB05A6748 /* TodayAndPractice.swift in Sources */,
+				99C69B7675DDE58969405ED3 /* ToneViews.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		2AD2EE6DBAFD3F330A503CA3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		5E7253A158D6E94EBC4AF51C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = CantoCompanion/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.colincreasman.cantoedu.companion;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		B410267E9CE69E25AA098CA0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		DDBF5EA629B0265EF4812F67 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = CantoCompanion/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.colincreasman.cantoedu.companion;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3B4D19B8E9095DC6FBA852E3 /* Build configuration list for PBXNativeTarget "CantoCompanion" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5E7253A158D6E94EBC4AF51C /* Debug */,
+				DDBF5EA629B0265EF4812F67 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		FC237D556AF2D12F8FC93FB1 /* Build configuration list for PBXProject "CantoCompanion" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2AD2EE6DBAFD3F330A503CA3 /* Debug */,
+				B410267E9CE69E25AA098CA0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		5A4EAEBA106B07FE8B776AD3 /* XCLocalSwiftPackageReference "CantoKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = CantoKit;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		E0E94D8022654D8446EAFFB9 /* CantoKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = CantoKit;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = A40CB09F872AFDE1CF2BAE37 /* Project object */;
+}

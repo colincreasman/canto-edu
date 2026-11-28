@@ -1,0 +1,60 @@
+# XcodeGen spec for the iPhone app. Regenerate the project after editing:
+#   cd ios && xcodegen generate
+name: CantoCompanion
+options:
+  bundleIdPrefix: io.github.colincreasman.cantoedu
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "0.1"
+    CURRENT_PROJECT_VERSION: "1"
+packages:
+  CantoKit:
+    path: CantoKit
+targets:
+  CantoCompanion:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: CantoCompanion/Sources
+      - path: CantoCompanion/Resources/Assets.xcassets
+      - path: CantoCompanion/Resources/Content
+        type: folder
+        buildPhase: resources
+    dependencies:
+      - package: CantoKit
+    scheme: {}
+    info:
+      path: CantoCompanion/Info.plist
+      properties:
+        CFBundleDisplayName: Out Loud
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        UILaunchScreen: {}
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        NSMicrophoneUsageDescription: Record yourself and see your pitch to practise Cantonese sounds and tones.
+        NSSpeechRecognitionUsageDescription: Check whether your Cantonese is understood by speech recognition.
+        ITSAppUsesNonExemptEncryption: false
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: io.github.colincreasman.cantoedu.companion
+        TARGETED_DEVICE_FAMILY: "1"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        CODE_SIGN_STYLE: Automatic
+        ENABLE_USER_SCRIPT_SANDBOXING: NO
+    preBuildScripts:
+      - name: Export content from the book
+        basedOnDependencyAnalysis: false
+        script: |
+          # Refreshes core.json, plus book.json and the personal CantoDict pack when the
+          # local manuscript and cache exist. Falls back to the committed core.json.
+          REPO="$SRCROOT/.."
+          PY=/usr/bin/python3
+          [ -x "$REPO/.venv/bin/python" ] && PY="$REPO/.venv/bin/python"
+          "$PY" "$SRCROOT/scripts/export_content.py" || echo "warning: content export failed; using existing JSON"
