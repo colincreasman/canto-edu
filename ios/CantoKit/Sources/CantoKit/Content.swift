@@ -73,6 +73,12 @@ public struct CoreContent: Codable, Sendable {
     public var builder: [LexItem]
 }
 
+/// A `::: hum` block: a tone melody the book asks you to hum before you say it.
+public struct HumExample: Codable, Hashable, Sendable {
+    public var jyutping: String
+    public var text: String
+}
+
 public struct BookChapter: Codable, Hashable, Identifiable, Sendable {
     public var number: Int
     public var title: String
@@ -83,6 +89,7 @@ public struct BookChapter: Codable, Hashable, Identifiable, Sendable {
     public var checkpoints: [String]
     public var sections: [PhraseSection]
     public var cantodict: [Int]
+    public var hums: [HumExample]?
 
     public var id: Int { number }
     public var phrases: [Phrase] { sections.flatMap(\.phrases) }

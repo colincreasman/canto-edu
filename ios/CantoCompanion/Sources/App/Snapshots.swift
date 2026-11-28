@@ -23,7 +23,8 @@ struct SnapshotRoot: View {
         case .deck: NavigationStack { DeckView(deck: library.core.decks[0]) }
         case .chapter:
             NavigationStack {
-                if let chapter = library.book?.chapters.first(where: { $0.number == 6 }) ?? library.book?.chapters.first {
+                let wanted = Int(ProcessInfo.processInfo.environment["CANTO_CHAPTER"] ?? "") ?? 6
+                if let chapter = library.book?.chapters.first(where: { $0.number == wanted }) ?? library.book?.chapters.first {
                     ChapterView(chapter: chapter)
                 } else {
                     Text("No book.json")

@@ -78,6 +78,7 @@ struct ChapterView: View {
     @Environment(AppModel.self) private var model
     let chapter: BookChapter
     @Local private var added: Int?
+    private let tonePlayer = TonePlayer()
 
     var body: some View {
         List {
@@ -88,6 +89,15 @@ struct ChapterView: View {
             if !chapter.outcomes.isEmpty {
                 Section("In this chapter") {
                     ForEach(chapter.outcomes, id: \.self) { RichText("• " + $0).font(.callout) }
+                }
+            }
+            ForEach(chapter.hums ?? [], id: \.self) { hum in
+                Section("Hum it: \(hum.jyutping)") {
+                    ToneStaffView(notes: Tones.melody(for: hum.jyutping)).frame(height: 140)
+                    if !hum.text.isEmpty { RichText(hum.text).font(.callout) }
+                    Button { tonePlayer.play(Tones.melody(for: hum.jyutping), doHz: model.voiceDoHz * 2) } label: {
+                        Label("Hum the melody", systemImage: "music.note")
+                    }
                 }
             }
             ForEach(chapter.sections) { PhraseSectionView(section: $0) }

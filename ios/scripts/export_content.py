@@ -28,6 +28,9 @@ OUT = IOS / "CantoCompanion" / "Resources" / "Content"
 MANUSCRIPT = REPO / "books" / "cantonese-out-loud" / "manuscript"
 
 INLINE = re.compile(r"\{([^{}|\n]+)\|([^{}|\n]+?)(?:\|([^{}\n]+))?\}")
+# Romanisation-only markup such as {aa}, {-p}, {saam1 / sam1} (no pipe, no characters).
+ROMAN = re.compile(r"\{([a-z0-9 ,/.\-\u2026]+)\}")
+TONED = re.compile(r"^[a-z]+[1-6]$")
 FENCE_OPEN = re.compile(r"^:::\s*([a-z]+)\b\s*(.*?)\s*$")
 FENCE_CLOSE = re.compile(r"^:::\s*$")
 SLOTS = {"SUBJ", "TIME", "PLACE", "VERB", "OBJ", "ADJ"}
@@ -45,6 +48,7 @@ def plain(text):
         gloss = (match.group(3) or "").strip()
         return "**{}**{}".format(jyut, " ({})".format(gloss) if gloss else "")
     text = INLINE.sub(swap, text)
+    text = ROMAN.sub(lambda match: "**{}**".format(match.group(1).strip()), text)
     text = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", text)
     return re.sub(r"\s+", " ", text).strip()
 
@@ -112,6 +116,23 @@ def section_from_block(kind, arg, body):
     return None
 
 
+def split_cells(line):
+    """Split a Markdown table row on |, except inside {漢字|jyutping|gloss} markup."""
+    cells, current, depth = [], "", 0
+    for char in line.strip().strip("|"):
+        if char == "{":
+            depth += 1
+        elif char == "}":
+            depth = max(0, depth - 1)
+        if char == "|" and depth == 0:
+            cells.append(current.strip())
+            current = ""
+        else:
+            current += char
+    cells.append(current.strip())
+    return cells
+
+
 def table_sections(lines, title_for_line, skip_line=lambda n: False):
     """Vocabulary tables whose header has Jyutping and Cantonese columns."""
     sections = []
@@ -119,13 +140,30 @@ def table_sections(lines, title_for_line, skip_line=lambda n: False):
     while index < len(lines):
         line = lines[index]
         if line.lstrip().startswith("|") and index + 1 < len(lines) and re.match(r"^\s*\|?\s*:?-{3,}", lines[index + 1]):
-            header = [cell.strip().lower() for cell in line.strip().strip("|").split("|")]
+            header = [cell.lower() for cell in split_cells(line)]
             rows = []
             end = index + 2
             while end < len(lines) and lines[end].lstrip().startswith("|"):
-                rows.append([cell.strip() for cell in lines[end].strip().strip("|").split("|")])
+                rows.append(split_cells(lines[end]))
                 end += 1
-            if "jyutping" in header and "cantonese" in header and not skip_line(index):
+            example_col = next((header.index(h) for h in ("example", "examples") if h in header), None)
+            if "jyutping" in header and example_col is not None and "cantonese" not in header and not skip_line(index):
+                # Sound tables: | Jyutping | Example | Notes | with {爸|baa1|dad} in the Example cell.
+                n_col = header.index("notes") if "notes" in header else None
+                phrases = []
+                for cells in rows:
+                    if len(cells) <= example_col:
+                        continue
+                    sound = ROMAN.sub(r"\1", re.sub(r"[*_`]", "", cells[header.index("jyutping")])).strip()
+                    note = cells[n_col] if n_col is not None and n_col < len(cells) else ""
+                    for match in INLINE.finditer(cells[example_col]):
+                        if is_toned(match.group(2)):
+                            label = "Example of {}".format(sound) if sound else ""
+                            detail = ": ".join(x for x in (label, note) if x)
+                            phrases.append(make_phrase(match.group(1), match.group(2), (match.group(3) or "") + " // " + detail))
+                if phrases:
+                    sections.append({"title": title_for_line(index), "kind": "table", "phrases": phrases})
+            elif "jyutping" in header and "cantonese" in header and not skip_line(index):
                 j_col, c_col = header.index("jyutping"), header.index("cantonese")
                 e_col = next((header.index(h) for h in ("meaning", "english", "job", "type") if h in header), None)
                 n_col = header.index("notes") if "notes" in header else None
@@ -134,11 +172,19 @@ def table_sections(lines, title_for_line, skip_line=lambda n: False):
                     if len(cells) <= max(j_col, c_col):
                         continue
                     chinese = re.sub(r"[*_`]", "", re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", cells[c_col])).strip()
-                    jyutping = re.sub(r"[*_`]", "", cells[j_col]).strip()
-                    if not chinese or not jyutping or not re.search(r"[\u3400-\u9fff]", chinese):
-                        continue
+                    jyutping = ROMAN.sub(r"\1", re.sub(r"[*_`]", "", cells[j_col])).strip()
                     english = cells[e_col] if e_col is not None and e_col < len(cells) else ""
                     note = cells[n_col] if n_col is not None and n_col < len(cells) and n_col != e_col else ""
+                    inline = INLINE.search(chinese)
+                    if inline:
+                        # A cell like {爸|baa1|dad}: the markup carries the example word.
+                        if not is_toned(jyutping):
+                            note = " ".join(x for x in ("Example of " + jyutping if jyutping else "", note) if x)
+                            jyutping = inline.group(2).strip()
+                        english = english or (inline.group(3) or "")
+                        chinese = inline.group(1).strip()
+                    if not chinese or not is_toned(jyutping) or not re.search(r"[\u3400-\u9fff]", chinese):
+                        continue
                     pairs = [(chinese, jyutping)]
                     if " / " in chinese and chinese.count(" / ") == jyutping.count(" / "):
                         pairs = list(zip(chinese.split(" / "), jyutping.split(" / ")))
@@ -151,6 +197,12 @@ def table_sections(lines, title_for_line, skip_line=lambda n: False):
             continue
         index += 1
     return sections
+
+
+def is_toned(jyutping):
+    """True when every syllable in a (slash-separated) Jyutping cell carries a tone number."""
+    tokens = [t for t in re.split(r"[\s,/.?!;:]+", jyutping.lower()) if t]
+    return bool(tokens) and all(TONED.match(t) for t in tokens)
 
 
 def front_matter(text):
@@ -268,7 +320,7 @@ def export_builder():
     for index, line in enumerate(lines):
         if not line.lstrip().startswith("|") or "---" in line:
             continue
-        cells = [cell.strip() for cell in line.strip().strip("|").split("|")]
+        cells = split_cells(line)
         if len(cells) < 4 or cells[2] not in SLOTS:
             continue
         info = {}
@@ -323,7 +375,7 @@ def export_book():
                 current = {
                     "number": chapter_number, "title": title,
                     "part": "Appendices" if chapter_number > 100 else part,
-                    "outcomes": [], "takeaways": [], "missions": [], "checkpoints": [],
+                    "outcomes": [], "takeaways": [], "missions": [], "checkpoints": [], "hums": [],
                     "sections": [], "cantodict": [], "_start": number, "_file": lines,
                 }
                 file_chapters.append(current)
@@ -350,6 +402,10 @@ def export_book():
                     if text:
                         chapter["missions" if kind == "mission" else "checkpoints"].append(
                             ("**{}** ".format(arg) if arg else "") + text)
+                    continue
+                if kind == "hum" and is_toned(arg):
+                    chapter["hums"].append({"jyutping": arg.strip(),
+                                            "text": plain(" ".join(l.strip() for l in block_body if l.strip()))})
                     continue
                 if kind == "cantodict":
                     chapter["cantodict"] += [int(x) for x in re.findall(r"\d+", arg)]
