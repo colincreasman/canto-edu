@@ -1,0 +1,6 @@
+beautifulsoup4>=4.12
+Markdown>=3.5
+EbookLib>=0.18
+reportlab>=4.0
+pypdf>=4.0
+pycantonese>=3.4

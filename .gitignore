@@ -1,0 +1,21 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# CantoDict cache: personal use only. The site's copyright terms forbid
+# publishing its content, and this repo is public.
+/data/
+
+# Built books and generated audio (contain CantoDict excerpts)
+/dist/
+/build/
+
+# OS / editor
+.DS_Store
+
+# Personalised manuscripts (personal details; see README)
+books/*/manuscript/
+
+# Local tools (EPUBCheck)
+/.tools/
