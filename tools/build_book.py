@@ -128,7 +128,7 @@ def md_inline(text):
     return re.sub(r"^<p>(.*)</p>$", r"\1", rendered.strip(), flags=re.S)
 
 
-JP_ONLY = re.compile(r"\{([a-z][a-z0-9 \-]*)\}")
+JP_ONLY = re.compile(r"\{(-?[a-z][a-z0-9 ,/.\-]*)\}")
 CODE_SPAN = re.compile(r"(`[^`]*`)")
 
 
@@ -616,13 +616,17 @@ def register_pdf_fonts():
     from reportlab.pdfbase.ttfonts import TTFont
 
     supplemental = Path("/System/Library/Fonts/Supplemental")
-    for family, filename in (("BookSerif", "Times New Roman"), ("BookSans", "Arial"),
-                             ("BookMono", "Courier New")):
+    for family, filename in (("BookSerif", "Times New Roman"), ("BookSans", "Arial")):
         for suffix, file_suffix in (("", ""), ("-Bold", " Bold"), ("-Italic", " Italic"),
                                     ("-BoldItalic", " Bold Italic")):
             registerFont(TTFont(family + suffix, str(supplemental / f"{filename}{file_suffix}.ttf")))
         registerFontFamily(family, normal=family, bold=family + "-Bold",
                            italic=family + "-Italic", boldItalic=family + "-BoldItalic")
+    menlo = "/System/Library/Fonts/Menlo.ttc"  # monospaced, with full box-drawing coverage
+    for index, suffix in enumerate(("", "-Bold", "-Italic", "-BoldItalic")):
+        registerFont(TTFont("BookMono" + suffix, menlo, subfontIndex=index))
+    registerFontFamily("BookMono", normal="BookMono", bold="BookMono-Bold",
+                       italic="BookMono-Italic", boldItalic="BookMono-BoldItalic")
     registerFont(TTFont("BookCJK", "/System/Library/Fonts/STHeiti Light.ttc", subfontIndex=0))
     registerFont(TTFont("BookSym", "/System/Library/Fonts/Supplemental/Arial Unicode.ttf"))
     _FONTS["done"] = True
@@ -632,11 +636,12 @@ EMOJI = re.compile("[\U0001F300-\U0001FAFF\u2600-\u27BF\uFE0F]")
 SYMBOL = re.compile(r"[\u2190-\u21ff\u2500-\u257f\u2580-\u25ff\u2190-\u2199♪♫]")
 
 
-def pdf_text(text):
-    """Escape text for a reportlab Paragraph, switching fonts for CJK and symbols."""
+def pdf_text(text, symbols=True):
+    """Escape text for a reportlab Paragraph, switching fonts for CJK (and symbols in prose)."""
     text = EMOJI.sub("", text)
     out, last = [], 0
-    pattern = re.compile(f"([{HAN}\u3000-\u303f\uff00-\uffef，。？！、：；「」（）]+)|({SYMBOL.pattern}+)")
+    symbol_group = f"|({SYMBOL.pattern}+)" if symbols else ""
+    pattern = re.compile(f"([{HAN}\u3000-\u303f\uff00-\uffef，。？！、：；「」（）]+){symbol_group}")
     for match in pattern.finditer(text):
         out.append(html.escape(text[last:match.start()]))
         face = "BookCJK" if match.group(1) else "BookSym"
@@ -812,12 +817,12 @@ def make_pdf(slug, meta, soup, font_size=10):
                 for nested in item.find_all(["ul", "ol"], recursive=False):
                     out += blocks(nested, indent + 1, width)
         elif node.name == "pre":
-            max_chars = int(width / (7.4 * 0.6)) - 1
+            max_chars = int(width / (7.4 * 0.602)) - 1
             wrapped = []
             for line in node.get_text().expandtabs(4).splitlines():
                 wrapped += textwrap.wrap(line, max_chars, replace_whitespace=False, drop_whitespace=False,
                                          break_long_words=True) or [""]
-            out.append(XPreformatted("\n".join(pdf_text(line) for line in wrapped), code_style))
+            out.append(XPreformatted("\n".join(pdf_text(line, symbols=False) for line in wrapped), code_style))
         elif node.name == "table":
             rows = []
             for row in node.find_all("tr"):
