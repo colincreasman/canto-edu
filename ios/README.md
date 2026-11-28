@@ -69,6 +69,10 @@ The logic lives in the `CantoKit` Swift package. Its tests run with just the Com
 cd ios/CantoKit && swift test          # 35 tests: Jyutping, search, numbers, sentence builder, SRS, pitch
 ```
 
+If `swift test` ever reports `plugin for module 'TestingMacros' not found`, run it again
+(or `rm -rf .build` first). The Command Line Tools' macro plugin server is occasionally
+flaky under heavy load.
+
 The whole iPhone app also builds as a Mac Catalyst app with the Command Line Tools. That
 type-checks every iOS API it uses and lets you try the UI on the Mac:
 
