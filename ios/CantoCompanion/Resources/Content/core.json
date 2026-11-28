@@ -1,0 +1,4449 @@
+{
+ "builder": [
+  {
+   "chinese": "我",
+   "english": "I",
+   "id": "SUBJ:ngo5",
+   "info": {
+    "person": "1s"
+   },
+   "jyutping": "ngo5",
+   "slot": "SUBJ"
+  },
+  {
+   "chinese": "你",
+   "english": "you",
+   "id": "SUBJ:nei5",
+   "info": {
+    "person": "2s"
+   },
+   "jyutping": "nei5",
+   "slot": "SUBJ"
+  },
+  {
+   "chinese": "佢",
+   "english": "he/she",
+   "id": "SUBJ:keoi5",
+   "info": {
+    "person": "3s"
+   },
+   "jyutping": "keoi5",
+   "slot": "SUBJ"
+  },
+  {
+   "chinese": "我哋",
+   "english": "we",
+   "id": "SUBJ:ngo5 dei6",
+   "info": {
+    "person": "1p"
+   },
+   "jyutping": "ngo5 dei6",
+   "slot": "SUBJ"
+  },
+  {
+   "chinese": "你哋",
+   "english": "you (all)",
+   "id": "SUBJ:nei5 dei6",
+   "info": {
+    "person": "2p"
+   },
+   "jyutping": "nei5 dei6",
+   "slot": "SUBJ"
+  },
+  {
+   "chinese": "佢哋",
+   "english": "they",
+   "id": "SUBJ:keoi5 dei6",
+   "info": {
+    "person": "3p"
+   },
+   "jyutping": "keoi5 dei6",
+   "slot": "SUBJ"
+  },
+  {
+   "chinese": "我老婆",
+   "english": "my wife",
+   "id": "SUBJ:ngo5 lou5 po4",
+   "info": {
+    "person": "3s"
+   },
+   "jyutping": "ngo5 lou5 po4",
+   "slot": "SUBJ"
+  },
+  {
+   "chinese": "外母",
+   "english": "my mother-in-law",
+   "id": "SUBJ:ngoi6 mou2",
+   "info": {
+    "person": "3s"
+   },
+   "jyutping": "ngoi6 mou2",
+   "slot": "SUBJ"
+  },
+  {
+   "chinese": "外父",
+   "english": "my father-in-law",
+   "id": "SUBJ:ngoi6 fu2",
+   "info": {
+    "person": "3s"
+   },
+   "jyutping": "ngoi6 fu2",
+   "slot": "SUBJ"
+  },
+  {
+   "chinese": "媽媽",
+   "english": "Mum",
+   "id": "SUBJ:maa4 maa1",
+   "info": {
+    "person": "3s"
+   },
+   "jyutping": "maa4 maa1",
+   "slot": "SUBJ"
+  },
+  {
+   "chinese": "爸爸",
+   "english": "Dad",
+   "id": "SUBJ:baa4 baa1",
+   "info": {
+    "person": "3s"
+   },
+   "jyutping": "baa4 baa1",
+   "slot": "SUBJ"
+  },
+  {
+   "chinese": "我個仔",
+   "english": "my son",
+   "id": "SUBJ:ngo5 go3 zai2",
+   "info": {
+    "person": "3s"
+   },
+   "jyutping": "ngo5 go3 zai2",
+   "slot": "SUBJ"
+  },
+  {
+   "chinese": "我個女",
+   "english": "my daughter",
+   "id": "SUBJ:ngo5 go3 neoi2",
+   "info": {
+    "person": "3s"
+   },
+   "jyutping": "ngo5 go3 neoi2",
+   "slot": "SUBJ"
+  },
+  {
+   "chinese": "呢個",
+   "english": "this one",
+   "id": "SUBJ:ni1 go3",
+   "info": {
+    "person": "3s",
+    "thing": "1"
+   },
+   "jyutping": "ni1 go3",
+   "slot": "SUBJ"
+  },
+  {
+   "chinese": "啲餸",
+   "english": "the food",
+   "id": "SUBJ:di1 sung3",
+   "info": {
+    "person": "3s",
+    "thing": "1"
+   },
+   "jyutping": "di1 sung3",
+   "slot": "SUBJ"
+  },
+  {
+   "chinese": "今日",
+   "english": "today",
+   "id": "TIME:gam1 jat6",
+   "info": {
+    "tense": "neutral"
+   },
+   "jyutping": "gam1 jat6",
+   "slot": "TIME"
+  },
+  {
+   "chinese": "聽日",
+   "english": "tomorrow",
+   "id": "TIME:ting1 jat6",
+   "info": {
+    "tense": "future"
+   },
+   "jyutping": "ting1 jat6",
+   "slot": "TIME"
+  },
+  {
+   "chinese": "尋日",
+   "english": "yesterday",
+   "id": "TIME:cam4 jat6",
+   "info": {
+    "tense": "past"
+   },
+   "jyutping": "cam4 jat6",
+   "slot": "TIME"
+  },
+  {
+   "chinese": "而家",
+   "english": "now",
+   "id": "TIME:ji4 gaa1",
+   "info": {
+    "tense": "now"
+   },
+   "jyutping": "ji4 gaa1",
+   "slot": "TIME"
+  },
+  {
+   "chinese": "頭先",
+   "english": "a moment ago",
+   "id": "TIME:tau4 sin1",
+   "info": {
+    "tense": "past"
+   },
+   "jyutping": "tau4 sin1",
+   "slot": "TIME"
+  },
+  {
+   "chinese": "等陣",
+   "english": "in a bit",
+   "id": "TIME:dang2 zan6",
+   "info": {
+    "tense": "future"
+   },
+   "jyutping": "dang2 zan6",
+   "slot": "TIME"
+  },
+  {
+   "chinese": "今晚",
+   "english": "tonight",
+   "id": "TIME:gam1 maan5",
+   "info": {
+    "tense": "future"
+   },
+   "jyutping": "gam1 maan5",
+   "slot": "TIME"
+  },
+  {
+   "chinese": "星期日",
+   "english": "on Sunday",
+   "id": "TIME:sing1 kei4 jat6",
+   "info": {
+    "tense": "neutral"
+   },
+   "jyutping": "sing1 kei4 jat6",
+   "slot": "TIME"
+  },
+  {
+   "chinese": "週末",
+   "english": "at the weekend",
+   "id": "TIME:zau1 mut6",
+   "info": {
+    "tense": "neutral"
+   },
+   "jyutping": "zau1 mut6",
+   "slot": "TIME"
+  },
+  {
+   "chinese": "每日",
+   "english": "every day",
+   "id": "TIME:mui5 jat6",
+   "info": {
+    "tense": "habit"
+   },
+   "jyutping": "mui5 jat6",
+   "slot": "TIME"
+  },
+  {
+   "chinese": "上個禮拜",
+   "english": "last week",
+   "id": "TIME:soeng6 go3 lai5 baai3",
+   "info": {
+    "tense": "past"
+   },
+   "jyutping": "soeng6 go3 lai5 baai3",
+   "slot": "TIME"
+  },
+  {
+   "chinese": "下個禮拜",
+   "english": "next week",
+   "id": "TIME:haa6 go3 lai5 baai3",
+   "info": {
+    "tense": "future"
+   },
+   "jyutping": "haa6 go3 lai5 baai3",
+   "slot": "TIME"
+  },
+  {
+   "chinese": "屋企",
+   "english": "home",
+   "id": "PLACE:uk1 kei2",
+   "info": {
+    "at": "at home",
+    "to": "home"
+   },
+   "jyutping": "uk1 kei2",
+   "slot": "PLACE"
+  },
+  {
+   "chinese": "外母屋企",
+   "english": "my in-laws' place",
+   "id": "PLACE:ngoi6 mou2 uk1 kei2",
+   "info": {
+    "at": "at my in-laws' place",
+    "to": "to my in-laws' place"
+   },
+   "jyutping": "ngoi6 mou2 uk1 kei2",
+   "slot": "PLACE"
+  },
+  {
+   "chinese": "公司",
+   "english": "the office",
+   "id": "PLACE:gung1 si1",
+   "info": {
+    "at": "at the office",
+    "to": "to the office"
+   },
+   "jyutping": "gung1 si1",
+   "slot": "PLACE"
+  },
+  {
+   "chinese": "廚房",
+   "english": "the kitchen",
+   "id": "PLACE:cyu4 fong2",
+   "info": {
+    "at": "in the kitchen",
+    "to": "to the kitchen"
+   },
+   "jyutping": "cyu4 fong2",
+   "slot": "PLACE"
+  },
+  {
+   "chinese": "酒樓",
+   "english": "the dim sum restaurant",
+   "id": "PLACE:zau2 lau4",
+   "info": {
+    "at": "at the dim sum restaurant",
+    "to": "to the dim sum restaurant"
+   },
+   "jyutping": "zau2 lau4",
+   "slot": "PLACE"
+  },
+  {
+   "chinese": "餐廳",
+   "english": "a restaurant",
+   "id": "PLACE:caan1 teng1",
+   "info": {
+    "at": "at a restaurant",
+    "to": "to a restaurant"
+   },
+   "jyutping": "caan1 teng1",
+   "slot": "PLACE"
+  },
+  {
+   "chinese": "超市",
+   "english": "the supermarket",
+   "id": "PLACE:ciu1 si5",
+   "info": {
+    "at": "at the supermarket",
+    "to": "to the supermarket"
+   },
+   "jyutping": "ciu1 si5",
+   "slot": "PLACE"
+  },
+  {
+   "chinese": "市場",
+   "english": "the market",
+   "id": "PLACE:si5 coeng4",
+   "info": {
+    "at": "at the market",
+    "to": "to the market"
+   },
+   "jyutping": "si5 coeng4",
+   "slot": "PLACE"
+  },
+  {
+   "chinese": "公園",
+   "english": "the park",
+   "id": "PLACE:gung1 jyun2",
+   "info": {
+    "at": "at the park",
+    "to": "to the park"
+   },
+   "jyutping": "gung1 jyun2",
+   "slot": "PLACE"
+  },
+  {
+   "chinese": "醫院",
+   "english": "the hospital",
+   "id": "PLACE:ji1 jyun2",
+   "info": {
+    "at": "at the hospital",
+    "to": "to the hospital"
+   },
+   "jyutping": "ji1 jyun2",
+   "slot": "PLACE"
+  },
+  {
+   "chinese": "香港",
+   "english": "Hong Kong",
+   "id": "PLACE:hoeng1 gong2",
+   "info": {
+    "at": "in Hong Kong",
+    "to": "to Hong Kong"
+   },
+   "jyutping": "hoeng1 gong2",
+   "slot": "PLACE"
+  },
+  {
+   "chinese": "越南",
+   "english": "Vietnam",
+   "id": "PLACE:jyut6 naam4",
+   "info": {
+    "at": "in Vietnam",
+    "to": "to Vietnam"
+   },
+   "jyutping": "jyut6 naam4",
+   "slot": "PLACE"
+  },
+  {
+   "chinese": "加拿大",
+   "english": "Canada",
+   "id": "PLACE:gaa1 naa4 daai6",
+   "info": {
+    "at": "in Canada",
+    "to": "to Canada"
+   },
+   "jyutping": "gaa1 naa4 daai6",
+   "slot": "PLACE"
+  },
+  {
+   "chinese": "食",
+   "english": "eat",
+   "id": "VERB:sik6",
+   "info": {
+    "forms": "eat,eats,ate,eaten,eating",
+    "obj": "food,thing"
+   },
+   "jyutping": "sik6",
+   "slot": "VERB"
+  },
+  {
+   "chinese": "飲",
+   "english": "drink",
+   "id": "VERB:jam2",
+   "info": {
+    "forms": "drink,drinks,drank,drunk,drinking",
+    "obj": "drink,soup,thing"
+   },
+   "jyutping": "jam2",
+   "slot": "VERB"
+  },
+  {
+   "chinese": "煮",
+   "english": "cook",
+   "id": "VERB:zyu2",
+   "info": {
+    "forms": "cook,cooks,cooked,cooked,cooking",
+    "obj": "food,soup"
+   },
+   "jyutping": "zyu2",
+   "slot": "VERB"
+  },
+  {
+   "chinese": "買",
+   "english": "buy",
+   "id": "VERB:maai5",
+   "info": {
+    "forms": "buy,buys,bought,bought,buying",
+    "obj": "food,drink,thing"
+   },
+   "jyutping": "maai5",
+   "slot": "VERB"
+  },
+  {
+   "chinese": "睇",
+   "english": "watch",
+   "id": "VERB:tai2",
+   "info": {
+    "forms": "watch,watches,watched,watched,watching",
+    "obj": "show"
+   },
+   "jyutping": "tai2",
+   "slot": "VERB"
+  },
+  {
+   "chinese": "聽",
+   "english": "listen to",
+   "id": "VERB:teng1",
+   "info": {
+    "forms": "listen to,listens to,listened to,listened to,listening to",
+    "obj": "music"
+   },
+   "jyutping": "teng1",
+   "slot": "VERB"
+  },
+  {
+   "chinese": "鍾意",
+   "english": "like",
+   "id": "VERB:zung1 ji3",
+   "info": {
+    "forms": "like,likes,liked,liked,liking",
+    "obj": "food,drink,soup,show,music,thing",
+    "stative": "1"
+   },
+   "jyutping": "zung1 ji3",
+   "slot": "VERB"
+  },
+  {
+   "chinese": "要",
+   "english": "want",
+   "id": "VERB:jiu3",
+   "info": {
+    "forms": "want,wants,wanted,wanted,wanting",
+    "obj": "food,drink,soup,thing",
+    "stative": "1"
+   },
+   "jyutping": "jiu3",
+   "slot": "VERB"
+  },
+  {
+   "chinese": "有",
+   "english": "have",
+   "id": "VERB:jau5",
+   "info": {
+    "copula": "jau",
+    "forms": "have,has,had,had,having",
+    "obj": "food,drink,soup,thing"
+   },
+   "jyutping": "jau5",
+   "slot": "VERB"
+  },
+  {
+   "chinese": "係",
+   "english": "be",
+   "id": "VERB:hai6",
+   "info": {
+    "copula": "hai",
+    "obj": "role"
+   },
+   "jyutping": "hai6",
+   "slot": "VERB"
+  },
+  {
+   "chinese": "去",
+   "english": "go",
+   "id": "VERB:heoi3",
+   "info": {
+    "been": "been",
+    "forms": "go,goes,went,gone,going",
+    "motion": "1"
+   },
+   "jyutping": "heoi3",
+   "slot": "VERB"
+  },
+  {
+   "chinese": "返",
+   "english": "go back",
+   "id": "VERB:faan1",
+   "info": {
+    "been": "been back",
+    "forms": "go back,goes back,went back,gone back,going back",
+    "motion": "1"
+   },
+   "jyutping": "faan1",
+   "slot": "VERB"
+  },
+  {
+   "chinese": "嚟",
+   "english": "come",
+   "id": "VERB:lai4",
+   "info": {
+    "forms": "come,comes,came,come,coming",
+    "motion": "1"
+   },
+   "jyutping": "lai4",
+   "slot": "VERB"
+  },
+  {
+   "chinese": "食飯",
+   "english": "eat (a meal)",
+   "id": "VERB:sik6 faan6",
+   "info": {
+    "forms": "eat,eats,ate,eaten,eating",
+    "split": "1",
+    "vo": ""
+   },
+   "jyutping": "sik6 faan6",
+   "slot": "VERB"
+  },
+  {
+   "chinese": "飲茶",
+   "english": "have dim sum",
+   "id": "VERB:jam2 caa4",
+   "info": {
+    "forms": "have,has,had,had,having",
+    "split": "1",
+    "vo": "dim sum"
+   },
+   "jyutping": "jam2 caa4",
+   "slot": "VERB"
+  },
+  {
+   "chinese": "煮飯",
+   "english": "cook (a meal)",
+   "id": "VERB:zyu2 faan6",
+   "info": {
+    "forms": "cook,cooks,cooked,cooked,cooking",
+    "split": "1",
+    "vo": ""
+   },
+   "jyutping": "zyu2 faan6",
+   "slot": "VERB"
+  },
+  {
+   "chinese": "洗碗",
+   "english": "wash the dishes",
+   "id": "VERB:sai2 wun2",
+   "info": {
+    "forms": "wash,washes,washed,washed,washing",
+    "split": "1",
+    "vo": "the dishes"
+   },
+   "jyutping": "sai2 wun2",
+   "slot": "VERB"
+  },
+  {
+   "chinese": "洗衫",
+   "english": "do the laundry",
+   "id": "VERB:sai2 saam1",
+   "info": {
+    "forms": "do,does,did,done,doing",
+    "split": "1",
+    "vo": "the laundry"
+   },
+   "jyutping": "sai2 saam1",
+   "slot": "VERB"
+  },
+  {
+   "chinese": "買餸",
+   "english": "buy groceries",
+   "id": "VERB:maai5 sung3",
+   "info": {
+    "forms": "buy,buys,bought,bought,buying",
+    "split": "1",
+    "vo": "groceries"
+   },
+   "jyutping": "maai5 sung3",
+   "slot": "VERB"
+  },
+  {
+   "chinese": "返工",
+   "english": "go to work",
+   "id": "VERB:faan1 gung1",
+   "info": {
+    "forms": "go,goes,went,gone,going",
+    "split": "1",
+    "vo": "to work"
+   },
+   "jyutping": "faan1 gung1",
+   "slot": "VERB"
+  },
+  {
+   "chinese": "放工",
+   "english": "finish work",
+   "id": "VERB:fong3 gung1",
+   "info": {
+    "forms": "finish,finishes,finished,finished,finishing",
+    "split": "1",
+    "vo": "work"
+   },
+   "jyutping": "fong3 gung1",
+   "slot": "VERB"
+  },
+  {
+   "chinese": "做嘢",
+   "english": "work",
+   "id": "VERB:zou6 je5",
+   "info": {
+    "forms": "work,works,worked,worked,working",
+    "split": "1",
+    "vo": ""
+   },
+   "jyutping": "zou6 je5",
+   "slot": "VERB"
+  },
+  {
+   "chinese": "瞓覺",
+   "english": "sleep",
+   "id": "VERB:fan3 gaau3",
+   "info": {
+    "forms": "sleep,sleeps,slept,slept,sleeping",
+    "split": "1",
+    "vo": ""
+   },
+   "jyutping": "fan3 gaau3",
+   "slot": "VERB"
+  },
+  {
+   "chinese": "沖涼",
+   "english": "shower",
+   "id": "VERB:cung1 loeng4",
+   "info": {
+    "forms": "shower,showers,showered,showered,showering",
+    "split": "1",
+    "vo": ""
+   },
+   "jyutping": "cung1 loeng4",
+   "slot": "VERB"
+  },
+  {
+   "chinese": "睇戲",
+   "english": "see a movie",
+   "id": "VERB:tai2 hei3",
+   "info": {
+    "forms": "see,sees,saw,seen,seeing",
+    "split": "1",
+    "vo": "a movie"
+   },
+   "jyutping": "tai2 hei3",
+   "slot": "VERB"
+  },
+  {
+   "chinese": "行街",
+   "english": "go out",
+   "id": "VERB:haang4 gaai1",
+   "info": {
+    "forms": "go,goes,went,gone,going",
+    "split": "1",
+    "vo": "out"
+   },
+   "jyutping": "haang4 gaai1",
+   "slot": "VERB"
+  },
+  {
+   "chinese": "傾偈",
+   "english": "chat",
+   "id": "VERB:king1 gai2",
+   "info": {
+    "forms": "chat,chats,chatted,chatted,chatting",
+    "split": "1",
+    "vo": ""
+   },
+   "jyutping": "king1 gai2",
+   "slot": "VERB"
+  },
+  {
+   "chinese": "打電話",
+   "english": "phone",
+   "id": "VERB:daa2 din6 waa2",
+   "info": {
+    "forms": "call,calls,called,called,calling",
+    "split": "1",
+    "vo": ""
+   },
+   "jyutping": "daa2 din6 waa2",
+   "slot": "VERB"
+  },
+  {
+   "chinese": "打麻雀",
+   "english": "play mahjong",
+   "id": "VERB:daa2 maa4 zoek2",
+   "info": {
+    "forms": "play,plays,played,played,playing",
+    "split": "1",
+    "vo": "mahjong"
+   },
+   "jyutping": "daa2 maa4 zoek2",
+   "slot": "VERB"
+  },
+  {
+   "chinese": "揸車",
+   "english": "drive",
+   "id": "VERB:zaa1 ce1",
+   "info": {
+    "forms": "drive,drives,drove,driven,driving",
+    "split": "1",
+    "vo": ""
+   },
+   "jyutping": "zaa1 ce1",
+   "slot": "VERB"
+  },
+  {
+   "chinese": "學廣東話",
+   "english": "learn Cantonese",
+   "id": "VERB:hok6 gwong2 dung1 waa2",
+   "info": {
+    "forms": "learn,learns,learned,learned,learning",
+    "split": "1",
+    "vo": "Cantonese"
+   },
+   "jyutping": "hok6 gwong2 dung1 waa2",
+   "slot": "VERB"
+  },
+  {
+   "chinese": "玩音樂",
+   "english": "play music",
+   "id": "VERB:waan2 jam1 ngok6",
+   "info": {
+    "forms": "play,plays,played,played,playing",
+    "split": "1",
+    "vo": "music"
+   },
+   "jyutping": "waan2 jam1 ngok6",
+   "slot": "VERB"
+  },
+  {
+   "chinese": "忙",
+   "english": "busy",
+   "id": "ADJ:mong4",
+   "info": {},
+   "jyutping": "mong4",
+   "slot": "ADJ"
+  },
+  {
+   "chinese": "攰",
+   "english": "tired",
+   "id": "ADJ:gui6",
+   "info": {},
+   "jyutping": "gui6",
+   "slot": "ADJ"
+  },
+  {
+   "chinese": "肚餓",
+   "english": "hungry",
+   "id": "ADJ:tou5 ngo6",
+   "info": {},
+   "jyutping": "tou5 ngo6",
+   "slot": "ADJ"
+  },
+  {
+   "chinese": "飽",
+   "english": "full",
+   "id": "ADJ:baau2",
+   "info": {},
+   "jyutping": "baau2",
+   "slot": "ADJ"
+  },
+  {
+   "chinese": "開心",
+   "english": "happy",
+   "id": "ADJ:hoi1 sam1",
+   "info": {},
+   "jyutping": "hoi1 sam1",
+   "slot": "ADJ"
+  },
+  {
+   "chinese": "得閒",
+   "english": "free",
+   "id": "ADJ:dak1 haan4",
+   "info": {},
+   "jyutping": "dak1 haan4",
+   "slot": "ADJ"
+  },
+  {
+   "chinese": "好食",
+   "english": "tasty",
+   "id": "ADJ:hou2 sik6",
+   "info": {},
+   "jyutping": "hou2 sik6",
+   "slot": "ADJ"
+  },
+  {
+   "chinese": "熱",
+   "english": "hot",
+   "id": "ADJ:jit6",
+   "info": {},
+   "jyutping": "jit6",
+   "slot": "ADJ"
+  },
+  {
+   "chinese": "凍",
+   "english": "cold",
+   "id": "ADJ:dung3",
+   "info": {},
+   "jyutping": "dung3",
+   "slot": "ADJ"
+  },
+  {
+   "chinese": "緊張",
+   "english": "nervous",
+   "id": "ADJ:gan2 zoeng1",
+   "info": {},
+   "jyutping": "gan2 zoeng1",
+   "slot": "ADJ"
+  },
+  {
+   "chinese": "舒服",
+   "english": "comfortable",
+   "id": "ADJ:syu1 fuk6",
+   "info": {},
+   "jyutping": "syu1 fuk6",
+   "slot": "ADJ"
+  },
+  {
+   "chinese": "得意",
+   "english": "cute",
+   "id": "ADJ:dak1 ji3",
+   "info": {},
+   "jyutping": "dak1 ji3",
+   "slot": "ADJ"
+  },
+  {
+   "chinese": "貴",
+   "english": "expensive",
+   "id": "ADJ:gwai3",
+   "info": {},
+   "jyutping": "gwai3",
+   "slot": "ADJ"
+  },
+  {
+   "chinese": "平",
+   "english": "cheap",
+   "id": "ADJ:peng4",
+   "info": {},
+   "jyutping": "peng4",
+   "slot": "ADJ"
+  },
+  {
+   "chinese": "飯",
+   "english": "rice",
+   "id": "OBJ:faan6",
+   "info": {
+    "class": "food"
+   },
+   "jyutping": "faan6",
+   "slot": "OBJ"
+  },
+  {
+   "chinese": "麵",
+   "english": "noodles",
+   "id": "OBJ:min6",
+   "info": {
+    "class": "food"
+   },
+   "jyutping": "min6",
+   "slot": "OBJ"
+  },
+  {
+   "chinese": "粥",
+   "english": "congee",
+   "id": "OBJ:zuk1",
+   "info": {
+    "class": "food"
+   },
+   "jyutping": "zuk1",
+   "slot": "OBJ"
+  },
+  {
+   "chinese": "點心",
+   "english": "dim sum",
+   "id": "OBJ:dim2 sam1",
+   "info": {
+    "class": "food"
+   },
+   "jyutping": "dim2 sam1",
+   "slot": "OBJ"
+  },
+  {
+   "chinese": "魚",
+   "english": "fish",
+   "id": "OBJ:jyu2",
+   "info": {
+    "class": "food"
+   },
+   "jyutping": "jyu2",
+   "slot": "OBJ"
+  },
+  {
+   "chinese": "雞",
+   "english": "chicken",
+   "id": "OBJ:gai1",
+   "info": {
+    "class": "food"
+   },
+   "jyutping": "gai1",
+   "slot": "OBJ"
+  },
+  {
+   "chinese": "牛肉",
+   "english": "beef",
+   "id": "OBJ:ngau4 juk6",
+   "info": {
+    "class": "food"
+   },
+   "jyutping": "ngau4 juk6",
+   "slot": "OBJ"
+  },
+  {
+   "chinese": "菜",
+   "english": "vegetables",
+   "id": "OBJ:coi3",
+   "info": {
+    "class": "food"
+   },
+   "jyutping": "coi3",
+   "slot": "OBJ"
+  },
+  {
+   "chinese": "橙",
+   "english": "oranges",
+   "id": "OBJ:caang2",
+   "info": {
+    "class": "food"
+   },
+   "jyutping": "caang2",
+   "slot": "OBJ"
+  },
+  {
+   "chinese": "湯",
+   "english": "soup",
+   "id": "OBJ:tong1",
+   "info": {
+    "class": "soup"
+   },
+   "jyutping": "tong1",
+   "slot": "OBJ"
+  },
+  {
+   "chinese": "茶",
+   "english": "tea",
+   "id": "OBJ:caa4",
+   "info": {
+    "class": "drink"
+   },
+   "jyutping": "caa4",
+   "slot": "OBJ"
+  },
+  {
+   "chinese": "水",
+   "english": "water",
+   "id": "OBJ:seoi2",
+   "info": {
+    "class": "drink"
+   },
+   "jyutping": "seoi2",
+   "slot": "OBJ"
+  },
+  {
+   "chinese": "咖啡",
+   "english": "coffee",
+   "id": "OBJ:gaa3 fe1",
+   "info": {
+    "class": "drink"
+   },
+   "jyutping": "gaa3 fe1",
+   "slot": "OBJ"
+  },
+  {
+   "chinese": "啤酒",
+   "english": "beer",
+   "id": "OBJ:be1 zau2",
+   "info": {
+    "class": "drink"
+   },
+   "jyutping": "be1 zau2",
+   "slot": "OBJ"
+  },
+  {
+   "chinese": "嘢",
+   "english": "something",
+   "id": "OBJ:je5",
+   "info": {
+    "class": "food,drink,thing"
+   },
+   "jyutping": "je5",
+   "slot": "OBJ"
+  },
+  {
+   "chinese": "電視",
+   "english": "TV",
+   "id": "OBJ:din6 si6",
+   "info": {
+    "class": "show"
+   },
+   "jyutping": "din6 si6",
+   "slot": "OBJ"
+  },
+  {
+   "chinese": "電影",
+   "english": "a film",
+   "id": "OBJ:din6 jing2",
+   "info": {
+    "class": "show"
+   },
+   "jyutping": "din6 jing2",
+   "slot": "OBJ"
+  },
+  {
+   "chinese": "歌",
+   "english": "music",
+   "id": "OBJ:go1",
+   "info": {
+    "class": "music"
+   },
+   "jyutping": "go1",
+   "slot": "OBJ"
+  },
+  {
+   "chinese": "工程師",
+   "english": "an engineer",
+   "id": "OBJ:gung1 cing4 si1",
+   "info": {
+    "class": "role"
+   },
+   "jyutping": "gung1 cing4 si1",
+   "slot": "OBJ"
+  },
+  {
+   "chinese": "醫生",
+   "english": "a doctor",
+   "id": "OBJ:ji1 sang1",
+   "info": {
+    "class": "role"
+   },
+   "jyutping": "ji1 sang1",
+   "slot": "OBJ"
+  },
+  {
+   "chinese": "老師",
+   "english": "a teacher",
+   "id": "OBJ:lou5 si1",
+   "info": {
+    "class": "role"
+   },
+   "jyutping": "lou5 si1",
+   "slot": "OBJ"
+  },
+  {
+   "chinese": "學生",
+   "english": "a student",
+   "id": "OBJ:hok6 saang1",
+   "info": {
+    "class": "role"
+   },
+   "jyutping": "hok6 saang1",
+   "slot": "OBJ"
+  }
+ ],
+ "decks": [
+  {
+   "chapters": [
+    1,
+    5,
+    17
+   ],
+   "icon": "fork.knife",
+   "id": "table-survival",
+   "intro": "Short lines for the dinner table: thanking, praising, saying you're full, and rescuing yourself when you don't follow. Say each one out loud before you try it on family.",
+   "sections": [
+    {
+     "kind": "ex",
+     "phrases": [
+      {
+       "chinese": "多謝。",
+       "english": "Thank you.",
+       "id": "p4b8042e1d5ac",
+       "jyutping": "do1 ze6.",
+       "note": "For a gift, a meal or a favour. Keep the z short and unpuffed."
+      },
+      {
+       "chinese": "唔該。",
+       "english": "Thanks / please / excuse me.",
+       "id": "p8b5beac028f6",
+       "jyutping": "m4 goi1.",
+       "note": "For services and small requests: passing the dish, making room, holding a door."
+      },
+      {
+       "chinese": "好好食。",
+       "english": "It's delicious.",
+       "id": "pdc0c5801c2b5",
+       "jyutping": "hou2 hou2 sik6.",
+       "note": "Say it to the cook's face; it is the single most welcome line at the table."
+      },
+      {
+       "chinese": "我食飽喇。",
+       "english": "I'm full.",
+       "id": "p09bcc9e6a1be",
+       "jyutping": "ngo5 sik6 baau2 laa3.",
+       "note": "lit. I eat-full. A polite way to stop being served more."
+      },
+      {
+       "chinese": "我唔明。",
+       "english": "I don't understand.",
+       "id": "p025a48afe5a5",
+       "jyutping": "ngo5 m4 ming4.",
+       "note": "Short, honest and always useful."
+      }
+     ],
+     "title": "Five clean lines"
+    },
+    {
+     "kind": "ex",
+     "phrases": [
+      {
+       "chinese": "唔該講慢啲。",
+       "english": "Please speak more slowly.",
+       "id": "pa802b4246376",
+       "jyutping": "m4 goi1 gong2 maan6 di1."
+      },
+      {
+       "chinese": "再講多次。",
+       "english": "Say it again.",
+       "id": "p9aaff030b97a",
+       "jyutping": "zoi3 gong2 do1 ci3.",
+       "note": "lit. again say one-more-time."
+      },
+      {
+       "chinese": "我聽唔明。",
+       "english": "I can't make out what you said.",
+       "id": "p202eafc67518",
+       "jyutping": "ngo5 teng1 m4 ming4.",
+       "note": "About hearing; 我唔明 is more about meaning."
+      },
+      {
+       "chinese": "我明喇。",
+       "english": "I get it now.",
+       "id": "pbb25d2b27a1e",
+       "jyutping": "ngo5 ming4 laa3."
+      }
+     ],
+     "title": "Slow it down"
+    },
+    {
+     "kind": "ex",
+     "phrases": [
+      {
+       "chinese": "呢個點講？",
+       "english": "How do you say this?",
+       "id": "p9027687a329e",
+       "jyutping": "ni1 go3 dim2 gong2?",
+       "note": "Point at the thing as you ask."
+      },
+      {
+       "chinese": "呢個係咩嚟㗎？",
+       "english": "What is this?",
+       "id": "p8fbbdb8aa6c0",
+       "jyutping": "ni1 go3 hai6 me1 lai4 gaa3?",
+       "note": "lit. this is what-come-particle."
+      },
+      {
+       "chinese": "呢個係乜嘢？",
+       "english": "What is this?",
+       "id": "p13646153649d",
+       "jyutping": "ni1 go3 hai6 mat1 je5?",
+       "note": "A slightly more careful version of the line above."
+      },
+      {
+       "chinese": "呢個好食。",
+       "english": "This is tasty.",
+       "id": "pbaa314151493",
+       "jyutping": "ni1 go3 hou2 sik6."
+      },
+      {
+       "chinese": "我想試吓。",
+       "english": "I'd like to try it.",
+       "id": "p79359aff372d",
+       "jyutping": "ngo5 soeng2 si3 haa5.",
+       "note": "吓 is a light \"have a go\"."
+      }
+     ],
+     "title": "Asking what things are"
+    },
+    {
+     "kind": "ex",
+     "phrases": [
+      {
+       "chinese": "夠喇，多謝。",
+       "english": "That's enough, thank you.",
+       "id": "p0127440cb012",
+       "jyutping": "gau3 laa3, do1 ze6.",
+       "note": "Use when someone is about to add more to your bowl."
+      },
+      {
+       "chinese": "唔使喇，唔該。",
+       "english": "No need, thanks.",
+       "id": "p526ff4536276",
+       "jyutping": "m4 sai2 laa3, m4 goi1."
+      },
+      {
+       "chinese": "好呀，唔該。",
+       "english": "Yes please, thanks.",
+       "id": "p4434eb61e3d5",
+       "jyutping": "hou2 aa3, m4 goi1."
+      },
+      {
+       "chinese": "唔該晒。",
+       "english": "Thanks so much.",
+       "id": "pd47c8b057984",
+       "jyutping": "m4 goi1 saai3.",
+       "note": "晒 adds \"all / completely\"."
+      },
+      {
+       "chinese": "我自己嚟。",
+       "english": "I'll help myself.",
+       "id": "p0e7ddc62371c",
+       "jyutping": "ngo5 zi6 gei2 lai4."
+      }
+     ],
+     "title": "Accepting, refusing, thanking"
+    },
+    {
+     "kind": "ex",
+     "phrases": [
+      {
+       "chinese": "唔好意思。",
+       "english": "Sorry / excuse me.",
+       "id": "pd4a8bef6aeb5",
+       "jyutping": "m4 hou2 ji3 si1.",
+       "note": "Gentle, for a small interruption or mistake."
+      },
+      {
+       "chinese": "我識講少少。",
+       "english": "I can speak a little.",
+       "id": "pd550beb4072e",
+       "jyutping": "ngo5 sik1 gong2 siu2 siu2."
+      },
+      {
+       "chinese": "我想要啲水，唔該。",
+       "english": "I'd like some water, please.",
+       "id": "pe2361989d962",
+       "jyutping": "ngo5 soeng2 jiu3 di1 seoi2, m4 goi1."
+      },
+      {
+       "chinese": "幾好食。",
+       "english": "Quite tasty.",
+       "id": "p4363ac105472",
+       "jyutping": "gei2 hou2 sik6.",
+       "note": "Mild praise; 好好食 is warmer."
+      }
+     ],
+     "title": "Small rescues"
+    }
+   ],
+   "summary": "The first lines to say out loud at a family meal.",
+   "title": "Survive the Table"
+  },
+  {
+   "chapters": [
+    16,
+    18
+   ],
+   "icon": "hand.wave",
+   "id": "arrivals-and-goodbyes",
+   "intro": "What you say when you walk in, when you leave, and when a relative rings you. Greet the oldest person first; ask your wife which title to put in front of each name.",
+   "sections": [
+    {
+     "kind": "ex",
+     "phrases": [
+      {
+       "chinese": "我嚟喇。",
+       "english": "I'm here.",
+       "id": "p1e825eb07071",
+       "jyutping": "ngo5 lai4 laa3.",
+       "note": "Said as you arrive; \"I've come\"."
+      },
+      {
+       "chinese": "你好。",
+       "english": "Hello.",
+       "id": "pf6f0de258c34",
+       "jyutping": "nei5 hou2.",
+       "note": "Safe with anyone; family often use something warmer."
+      },
+      {
+       "chinese": "早晨。",
+       "english": "Good morning.",
+       "id": "pf70f1264c420",
+       "jyutping": "zou2 san4."
+      },
+      {
+       "chinese": "好耐冇見。",
+       "english": "Long time no see.",
+       "id": "p5833209e0df0",
+       "jyutping": "hou2 noi6 mou5 gin3."
+      },
+      {
+       "chinese": "你哋好嗎？",
+       "english": "How are you all?",
+       "id": "p3a31a1e9a6b1",
+       "jyutping": "nei5 dei6 hou2 maa3?",
+       "note": "你哋 is plural \"you\"."
+      }
+     ],
+     "title": "Walking in"
+    },
+    {
+     "kind": "ex",
+     "phrases": [
+      {
+       "chinese": "食咗飯未呀？",
+       "english": "Have you eaten yet?",
+       "id": "p4cd9662444be",
+       "jyutping": "sik6 zo2 faan6 mei6 aa3?",
+       "note": "lit. eat-done-rice-not-yet? A greeting as much as a question."
+      },
+      {
+       "chinese": "食咗喇。",
+       "english": "I've eaten.",
+       "id": "p6aae31e0e406",
+       "jyutping": "sik6 zo2 laa3."
+      },
+      {
+       "chinese": "重未食呀。",
+       "english": "Not yet.",
+       "id": "pb479ef75cc1b",
+       "jyutping": "zung6 mei6 sik6 aa3."
+      },
+      {
+       "chinese": "入嚟坐啦。",
+       "english": "Come in and sit down.",
+       "id": "p85cf5d5b6fa4",
+       "jyutping": "jap6 lai4 co5 laa1.",
+       "note": "What you will often hear from the host."
+      },
+      {
+       "chinese": "坐低啦。",
+       "english": "Sit down.",
+       "id": "p398f5e938046",
+       "jyutping": "co5 dai1 laa1.",
+       "note": "Casual; the same invitation."
+      }
+     ],
+     "title": "The classic exchange"
+    },
+    {
+     "kind": "ex",
+     "phrases": [
+      {
+       "chinese": "你哋食咗未呀？",
+       "english": "Have you all eaten yet?",
+       "id": "p07174aea79cb",
+       "jyutping": "nei5 dei6 sik6 zo2 mei6 aa3?"
+      },
+      {
+       "chinese": "今日好凍。",
+       "english": "It's cold today.",
+       "id": "p703e5f32be2e",
+       "jyutping": "gam1 jat6 hou2 dung3."
+      },
+      {
+       "chinese": "今日好熱。",
+       "english": "It's hot today.",
+       "id": "pb516ec357857",
+       "jyutping": "gam1 jat6 hou2 jit6."
+      },
+      {
+       "chinese": "塞車塞得好犀利。",
+       "english": "The traffic was terrible.",
+       "id": "pe368524503c1",
+       "jyutping": "sak1 ce1 sak1 dak1 hou2 sai1 lei6.",
+       "note": "lit. jammed-car jammed very fierce."
+      }
+     ],
+     "title": "Small talk on arrival"
+    },
+    {
+     "kind": "ex",
+     "phrases": [
+      {
+       "chinese": "我走先喇。",
+       "english": "I'll be off now.",
+       "id": "p93ad912a223e",
+       "jyutping": "ngo5 zau2 sin1 laa3.",
+       "note": "lit. I leave first."
+      },
+      {
+       "chinese": "我哋走先喇。",
+       "english": "We'll be off now.",
+       "id": "p70fedf886a21",
+       "jyutping": "ngo5 dei6 zau2 sin1 laa3."
+      },
+      {
+       "chinese": "多謝你哋。",
+       "english": "Thank you all.",
+       "id": "pc948f4116bdb",
+       "jyutping": "do1 ze6 nei5 dei6.",
+       "note": "For the meal, once you are heading out."
+      },
+      {
+       "chinese": "慢慢行。",
+       "english": "Take care / go slowly.",
+       "id": "pd055c558893b",
+       "jyutping": "maan6 maan2 haang4.",
+       "note": "What the host says to you at the door."
+      },
+      {
+       "chinese": "得閒再嚟。",
+       "english": "Come again when you're free.",
+       "id": "p4bc042f49f17",
+       "jyutping": "dak1 haan4 zoi3 lai4.",
+       "note": "Also something you will hear."
+      }
+     ],
+     "title": "Leaving"
+    },
+    {
+     "kind": "ex",
+     "phrases": [
+      {
+       "chinese": "拜拜。",
+       "english": "Bye.",
+       "id": "p9305e2a2ad8c",
+       "jyutping": "baai1 baai3.",
+       "note": "Casual."
+      },
+      {
+       "chinese": "聽日見。",
+       "english": "See you tomorrow.",
+       "id": "p2d327a492e3c",
+       "jyutping": "ting1 jat6 gin3."
+      },
+      {
+       "chinese": "小心啲。",
+       "english": "Be careful.",
+       "id": "p09facc60a465",
+       "jyutping": "siu2 sam1 di1."
+      },
+      {
+       "chinese": "到咗話我知。",
+       "english": "Tell me when you get there.",
+       "id": "p3617dc35ce63",
+       "jyutping": "dou3 zo2 waa6 ngo5 zi1."
+      },
+      {
+       "chinese": "早啲瞓。",
+       "english": "Get to bed early.",
+       "id": "pe8b7da33899b",
+       "jyutping": "zou2 di1 fan3."
+      }
+     ],
+     "title": "Goodbyes and safe travel"
+    },
+    {
+     "kind": "ex",
+     "phrases": [
+      {
+       "chinese": "喂，係我呀。",
+       "english": "Hello, it's me.",
+       "id": "p2e8ff611a587",
+       "jyutping": "wai2, hai6 ngo5 aa3."
+      },
+      {
+       "chinese": "聽唔聽到呀？",
+       "english": "Can you hear me?",
+       "id": "pce4be2887a1f",
+       "jyutping": "teng1 m4 teng1 dou2 aa3?",
+       "note": "lit. hear-not-hear-arrive?"
+      },
+      {
+       "chinese": "我聽唔到。",
+       "english": "I can't hear you.",
+       "id": "p2710cae0b81b",
+       "jyutping": "ngo5 teng1 m4 dou2."
+      },
+      {
+       "chinese": "等一等。",
+       "english": "Wait a moment.",
+       "id": "p430b2a1d1163",
+       "jyutping": "dang2 jat1 dang2."
+      },
+      {
+       "chinese": "遲啲打俾你。",
+       "english": "I'll call you back later.",
+       "id": "p98ec9cc8ccf6",
+       "jyutping": "ci4 di1 daa2 bei2 nei5."
+      }
+     ],
+     "title": "On the phone"
+    }
+   ],
+   "summary": "Greeting elders at the door, leaving politely, and phone calls.",
+   "title": "Arrivals and Goodbyes"
+  },
+  {
+   "chapters": [
+    17,
+    5
+   ],
+   "icon": "cup.and.saucer",
+   "id": "at-the-table",
+   "intro": "The things you say and hear while the food is on the table. Use the praise and offers freely; they are always welcome.",
+   "sections": [
+    {
+     "kind": "ex",
+     "phrases": [
+      {
+       "chinese": "你煮嘅餸好好味。",
+       "english": "The dish you cooked is delicious.",
+       "id": "pe1a2d2183cbd",
+       "jyutping": "nei5 zyu2 ge3 sung3 hou2 hou2 mei6.",
+       "note": "餸 is food eaten with rice."
+      },
+      {
+       "chinese": "你煮得好好。",
+       "english": "You cook really well.",
+       "id": "pe6cad38720d1",
+       "jyutping": "nei5 zyu2 dak1 hou2 hou2."
+      },
+      {
+       "chinese": "呢個菜好好食。",
+       "english": "This dish is really good.",
+       "id": "p392b04077f36",
+       "jyutping": "ni1 go3 coi3 hou2 hou2 sik6."
+      },
+      {
+       "chinese": "好香呀！",
+       "english": "It smells great!",
+       "id": "p039ac7ac5230",
+       "jyutping": "hou2 hoeng1 aa3!"
+      }
+     ],
+     "title": "Complimenting the cook"
+    },
+    {
+     "kind": "ex",
+     "phrases": [
+      {
+       "chinese": "呢個係乜嘢呀？",
+       "english": "What is this?",
+       "id": "paceee3c2d69c",
+       "jyutping": "ni1 go3 hai6 mat1 je5 aa3?"
+      },
+      {
+       "chinese": "點樣煮㗎？",
+       "english": "How do you cook it?",
+       "id": "pa3c24fa9f027",
+       "jyutping": "dim2 joeng2 zyu2 gaa3?",
+       "note": "lit. what-way cook?"
+      },
+      {
+       "chinese": "入面有啲乜嘢呀？",
+       "english": "What's in it?",
+       "id": "ped4e58de8e49",
+       "jyutping": "jap6 min6 jau5 di1 mat1 je5 aa3?"
+      },
+      {
+       "chinese": "係唔係你自己整嘅？",
+       "english": "Did you make it yourself?",
+       "id": "p0a265478b6cb",
+       "jyutping": "hai6 m4 hai6 nei5 zi6 gei2 zing2 ge3?"
+      },
+      {
+       "chinese": "下次可以教我嗎？",
+       "english": "Could you teach me next time?",
+       "id": "p664b1f934574",
+       "jyutping": "haa6 ci3 ho2 ji5 gaau3 ngo5 maa3?"
+      }
+     ],
+     "title": "Asking about a dish"
+    },
+    {
+     "kind": "ex",
+     "phrases": [
+      {
+       "chinese": "起筷喇。",
+       "english": "Let's start eating.",
+       "id": "p55fe9ebda4f8",
+       "jyutping": "hei2 faai3 laa1.",
+       "note": "lit. lift chopsticks. Often said by the eldest or the host."
+      },
+      {
+       "chinese": "食飯喇。",
+       "english": "Time to eat.",
+       "id": "p90f58448eca9",
+       "jyutping": "sik6 faan6 laa1."
+      },
+      {
+       "chinese": "慢慢食。",
+       "english": "Take your time eating.",
+       "id": "p04c68121f97a",
+       "jyutping": "maan6 maan2 sik6."
+      },
+      {
+       "chinese": "食多啲。",
+       "english": "Eat more.",
+       "id": "p4d26dd91f835",
+       "jyutping": "sik6 do1 di1.",
+       "note": "You will hear this a lot."
+      },
+      {
+       "chinese": "唔使客氣。",
+       "english": "Don't stand on ceremony.",
+       "id": "pc99bc09542ef",
+       "jyutping": "m4 sai2 haak3 hei3."
+      }
+     ],
+     "title": "Starting and eating"
+    },
+    {
+     "kind": "ex",
+     "phrases": [
+      {
+       "chinese": "我想添飯。",
+       "english": "I'd like more rice.",
+       "id": "pf84bd5d78d08",
+       "jyutping": "ngo5 soeng2 tim1 faan6."
+      },
+      {
+       "chinese": "再嚟一碗。",
+       "english": "Another bowl.",
+       "id": "p10403b4ee627",
+       "jyutping": "zoi3 lai4 jat1 wun2."
+      },
+      {
+       "chinese": "我飽喇，真㗎。",
+       "english": "I'm full, really.",
+       "id": "p927900b0206b",
+       "jyutping": "ngo5 baau2 laa3, zan1 gaa3."
+      },
+      {
+       "chinese": "夠喇，唔該。",
+       "english": "Enough, thanks.",
+       "id": "p49a3546a644c",
+       "jyutping": "gau3 laa3, m4 goi1."
+      }
+     ],
+     "title": "More, enough, no more"
+    },
+    {
+     "kind": "ex",
+     "phrases": [
+      {
+       "chinese": "飲湯啦。",
+       "english": "Have some soup.",
+       "id": "p368f39201962",
+       "jyutping": "jam2 tong1 laa1."
+      },
+      {
+       "chinese": "飲啖湯。",
+       "english": "Have a mouthful of soup.",
+       "id": "pdd7903b134cd",
+       "jyutping": "jam2 daam6 tong1.",
+       "note": "啖 is the measure word for mouthfuls."
+      },
+      {
+       "chinese": "我幫你斟茶。",
+       "english": "Let me pour you tea.",
+       "id": "p8f309def5d4b",
+       "jyutping": "ngo5 bong1 nei5 zam1 caa4.",
+       "note": "Pour for elders first."
+      }
+     ],
+     "title": "Soup and tea"
+    },
+    {
+     "kind": "ex",
+     "phrases": [
+      {
+       "chinese": "好鹹。",
+       "english": "Very salty.",
+       "id": "p1c87d6fb06da",
+       "jyutping": "hou2 haam4."
+      },
+      {
+       "chinese": "好淡。",
+       "english": "Bland.",
+       "id": "p19cd1ec1f033",
+       "jyutping": "hou2 taam5."
+      },
+      {
+       "chinese": "好甜。",
+       "english": "Very sweet.",
+       "id": "pa0b409f996f0",
+       "jyutping": "hou2 tim4."
+      },
+      {
+       "chinese": "好辣。",
+       "english": "Very spicy.",
+       "id": "p353b5a717172",
+       "jyutping": "hou2 laat6."
+      },
+      {
+       "chinese": "好脆。",
+       "english": "Crunchy.",
+       "id": "p9e3dc4d916fd",
+       "jyutping": "hou2 ceoi3."
+      },
+      {
+       "chinese": "好滑。",
+       "english": "Smooth, silky.",
+       "id": "pcb0dc3087dfd",
+       "jyutping": "hou2 waat6."
+      }
+     ],
+     "title": "Tastes and textures"
+    },
+    {
+     "kind": "ex",
+     "phrases": [
+      {
+       "chinese": "我嚟洗碗。",
+       "english": "I'll do the dishes.",
+       "id": "pd79201c2edd5",
+       "jyutping": "ngo5 lai4 sai2 wun2."
+      },
+      {
+       "chinese": "我嚟執枱。",
+       "english": "I'll clear the table.",
+       "id": "p3c5ffe49ed0e",
+       "jyutping": "ngo5 lai4 zap1 toi2."
+      },
+      {
+       "chinese": "有冇嘢可以幫手？",
+       "english": "Is there anything I can help with?",
+       "id": "pe9ac7eca525a",
+       "jyutping": "jau5 mou5 je5 ho2 ji5 bong1 sau2?"
+      }
+     ],
+     "title": "Helping out"
+    }
+   ],
+   "summary": "Praising the cook, tastes and textures, more food, tea and washing up.",
+   "title": "At the Table"
+  },
+  {
+   "chapters": [
+    23,
+    1,
+    6
+   ],
+   "icon": "questionmark.bubble",
+   "id": "repair-and-confidence",
+   "intro": "You will not know every word, and that is fine. These lines keep a conversation going while you find the word, ask for it, or point around it.",
+   "sections": [
+    {
+     "kind": "ex",
+     "phrases": [
+      {
+       "chinese": "我唔明。",
+       "english": "I don't understand.",
+       "id": "p025a48afe5a5",
+       "jyutping": "ngo5 m4 ming4."
+      },
+      {
+       "chinese": "我唔係好明。",
+       "english": "I don't quite understand.",
+       "id": "p5b811a1a7bee",
+       "jyutping": "ngo5 m4 hai6 hou2 ming4."
+      },
+      {
+       "chinese": "我聽到，但係唔明。",
+       "english": "I heard it, but I don't understand.",
+       "id": "p3931a59711dd",
+       "jyutping": "ngo5 teng1 dou2, daan6 hai6 m4 ming4."
+      },
+      {
+       "chinese": "我明一半。",
+       "english": "I understood half.",
+       "id": "pf416b4ff7409",
+       "jyutping": "ngo5 ming4 jat1 bun3."
+      },
+      {
+       "chinese": "我明喇，多謝。",
+       "english": "I get it, thanks.",
+       "id": "p8998aa585655",
+       "jyutping": "ngo5 ming4 laa3, do1 ze6."
+      }
+     ],
+     "title": "Saying what you did and didn't get"
+    },
+    {
+     "kind": "ex",
+     "phrases": [
+      {
+       "chinese": "你係咪話...？",
+       "english": "Do you mean...?",
+       "id": "p380b2ca5fb64",
+       "jyutping": "nei5 hai6 mai6 waa6 ...?",
+       "note": "lit. you are-not-are say...? Finish with the word you think you heard."
+      },
+      {
+       "chinese": "即係咩呀？",
+       "english": "Meaning what? / What does that mean?",
+       "id": "p8666d329057f",
+       "jyutping": "zik1 hai6 me1 aa3?"
+      },
+      {
+       "chinese": "你講咩呀？",
+       "english": "What did you say?",
+       "id": "p9fcb645c42af",
+       "jyutping": "nei5 gong2 me1 aa3?"
+      },
+      {
+       "chinese": "係唔係噉講？",
+       "english": "Is that how you say it?",
+       "id": "pf285289b0a90",
+       "jyutping": "hai6 m4 hai6 gam2 gong2?"
+      },
+      {
+       "chinese": "我講得啱唔啱？",
+       "english": "Did I say that right?",
+       "id": "pe9208b9e5051",
+       "jyutping": "ngo5 gong2 dak1 ngaam1 m4 ngaam1?"
+      }
+     ],
+     "title": "Checking"
+    },
+    {
+     "kind": "ex",
+     "phrases": [
+      {
+       "chinese": "等我諗吓。",
+       "english": "Let me think.",
+       "id": "pfe1c2677290b",
+       "jyutping": "dang2 ngo5 nam2 haa5."
+      },
+      {
+       "chinese": "點講呢？",
+       "english": "How do I say it?",
+       "id": "p80629d0fb6cf",
+       "jyutping": "dim2 gong2 ne1?",
+       "note": "Said to yourself as you search."
+      },
+      {
+       "chinese": "等一等。",
+       "english": "Wait a moment.",
+       "id": "p430b2a1d1163",
+       "jyutping": "dang2 jat1 dang2."
+      },
+      {
+       "chinese": "我慢慢講。",
+       "english": "I'll say it slowly.",
+       "id": "pc38ada83adc8",
+       "jyutping": "ngo5 maan6 maan2 gong2."
+      },
+      {
+       "chinese": "我想講...但係唔識講。",
+       "english": "I want to say... but I don't know how.",
+       "id": "pb3642b8f5d4c",
+       "jyutping": "ngo5 soeng2 gong2 ... daan6 hai6 m4 sik1 gong2."
+      }
+     ],
+     "title": "Buying time"
+    },
+    {
+     "kind": "ex",
+     "phrases": [
+      {
+       "chinese": "呢個用廣東話點講？",
+       "english": "How do you say this in Cantonese?",
+       "id": "p5530500cf9a3",
+       "jyutping": "ni1 go3 jung6 gwong2 dung1 waa2 dim2 gong2?"
+      },
+      {
+       "chinese": "點講\"meeting\"？",
+       "english": "How do you say \"meeting\"?",
+       "id": "pffe36c99ce8f",
+       "jyutping": "dim2 gong2 \"meeting\"?",
+       "note": "Say the English word, then ask."
+      },
+      {
+       "chinese": "我唔知點講。",
+       "english": "I don't know how to say it.",
+       "id": "pc11e33659ee3",
+       "jyutping": "ngo5 m4 zi1 dim2 gong2."
+      },
+      {
+       "chinese": "可唔可以教我？",
+       "english": "Could you teach me?",
+       "id": "p7e5643ddf5c4",
+       "jyutping": "ho2 m4 ho2 ji5 gaau3 ngo5?"
+      },
+      {
+       "chinese": "再講一次，慢啲。",
+       "english": "Once more, slower.",
+       "id": "pc857ccd58ec3",
+       "jyutping": "zoi3 gong2 jat1 ci3, maan6 di1."
+      }
+     ],
+     "title": "Asking how to say something"
+    },
+    {
+     "kind": "ex",
+     "phrases": [
+      {
+       "chinese": "呢個係用嚟食飯嘅嘢。",
+       "english": "This is a thing you eat rice with.",
+       "id": "pcee8d50d3d1c",
+       "jyutping": "ni1 go3 hai6 jung6 lai4 sik6 faan6 ge3 je5.",
+       "note": "The frame: 用嚟 + verb + 嘅嘢 = \"a thing used to ...\"."
+      },
+      {
+       "chinese": "佢係喺屋企煮飯嘅人。",
+       "english": "She's the person who cooks at home.",
+       "id": "p7ac170b55ade",
+       "jyutping": "keoi5 hai6 hai2 uk1 kei2 zyu2 faan6 ge3 jan4."
+      },
+      {
+       "chinese": "就係噉嘅嘢。",
+       "english": "It's something like that.",
+       "id": "p18db701068e1",
+       "jyutping": "zau6 hai6 gam2 ge3 je5."
+      },
+      {
+       "chinese": "呢個同嗰個差唔多。",
+       "english": "This is nearly the same as that one.",
+       "id": "pe19f0708c4b1",
+       "jyutping": "ni1 go3 tung4 go2 go3 caa1 m4 do1."
+      }
+     ],
+     "title": "Talking around a word"
+    },
+    {
+     "kind": "ex",
+     "phrases": [
+      {
+       "chinese": "我講得唔好。",
+       "english": "My Cantonese isn't good.",
+       "id": "p122599d7ea55",
+       "jyutping": "ngo5 gong2 dak1 m4 hou2."
+      },
+      {
+       "chinese": "我講錯咗。",
+       "english": "I said it wrong.",
+       "id": "p357fddc85751",
+       "jyutping": "ngo5 gong2 co3 zo2."
+      },
+      {
+       "chinese": "我識聽少少，識講更少。",
+       "english": "I understand a little and speak even less.",
+       "id": "pb01bb1c78383",
+       "jyutping": "ngo5 sik1 teng1 siu2 siu2, sik1 gong2 gang3 siu2."
+      },
+      {
+       "chinese": "我哋用English講得唔得？",
+       "english": "Is it OK if we use English for this?",
+       "id": "p682da0f4e006",
+       "jyutping": "ngo5 dei6 jung6 English gong2 dak1 m4 dak1?"
+      },
+      {
+       "chinese": "我最近好busy。",
+       "english": "I've been really busy lately.",
+       "id": "p3a3cb6411dcc",
+       "jyutping": "ngo5 zeoi3 gan6 hou2 busy.",
+       "note": "Mixing in an English word is normal; do it when you're stuck."
+      }
+     ],
+     "title": "Admitting limits, gently"
+    }
+   ],
+   "summary": "Clarify, buy time, work around missing words and keep talking.",
+   "title": "Repair and Confidence"
+  },
+  {
+   "chapters": [
+    16,
+    5
+   ],
+   "icon": "person.2",
+   "id": "family-and-kinship",
+   "intro": "Kinship terms vary by family. The relationship labels here are standard dictionary forms; what you actually say to someone's face may differ, so confirm each one with your wife. Ask early.",
+   "sections": [
+    {
+     "kind": "ex",
+     "phrases": [
+      {
+       "chinese": "外父",
+       "english": "wife's father",
+       "id": "p700837f2e986",
+       "jyutping": "ngoi6 fu2",
+       "note": "Referring to him (\"my father-in-law\"). Not necessarily what you call him."
+      },
+      {
+       "chinese": "外母",
+       "english": "wife's mother",
+       "id": "p8d6c2c43fb10",
+       "jyutping": "ngoi6 mou2",
+       "note": "Referring to her. The tone on 母 is changed (mou5 becomes mou2)."
+      },
+      {
+       "chinese": "爸爸",
+       "english": "dad",
+       "id": "p69b4826ee235",
+       "jyutping": "baa4 baa1",
+       "note": "One option for addressing her father; confirm first."
+      },
+      {
+       "chinese": "媽媽",
+       "english": "mum",
+       "id": "p0f72f756d820",
+       "jyutping": "maa4 maa1",
+       "note": "One option for addressing her mother; confirm first."
+      },
+      {
+       "chinese": "阿爸",
+       "english": "dad [casual]",
+       "id": "p3ea08ea683d3",
+       "jyutping": "aa3 baa4",
+       "note": "Another common form of address; family varies."
+      },
+      {
+       "chinese": "阿媽",
+       "english": "mum [casual]",
+       "id": "pcbf0b71af28b",
+       "jyutping": "aa3 maa1",
+       "note": "Another common form of address; family varies."
+      }
+     ],
+     "title": "Wife's parents"
+    },
+    {
+     "kind": "ex",
+     "phrases": [
+      {
+       "chinese": "我應該點稱呼你呀？",
+       "english": "What should I call you?",
+       "id": "p2add3521e970",
+       "jyutping": "ngo5 jing1 goi1 dim2 cing1 fu1 nei5 aa3?",
+       "note": "Polite; fine to ask an elder."
+      },
+      {
+       "chinese": "你想我點叫你呀？",
+       "english": "What would you like me to call you?",
+       "id": "p8870c0c82c35",
+       "jyutping": "nei5 soeng2 ngo5 dim2 giu3 nei5 aa3?"
+      },
+      {
+       "chinese": "我應該點叫佢呀？",
+       "english": "What should I call him or her?",
+       "id": "p89f9b65a2838",
+       "jyutping": "ngo5 jing1 goi1 dim2 giu3 keoi5 aa3?",
+       "note": "Ask your wife this one in private."
+      },
+      {
+       "chinese": "我哋屋企叫佢...。",
+       "english": "In our family we call him or her...",
+       "id": "pa17cc5871a23",
+       "jyutping": "ngo5 dei6 uk1 kei2 giu3 keoi5 ....",
+       "note": "The frame for what she may answer you with."
+      }
+     ],
+     "title": "Asking how to address people"
+    },
+    {
+     "kind": "ex",
+     "phrases": [
+      {
+       "chinese": "大舅",
+       "english": "wife's elder brother",
+       "id": "p6dbfb1c29442",
+       "jyutping": "daai6 kau5",
+       "note": "Referring; address varies."
+      },
+      {
+       "chinese": "舅仔",
+       "english": "wife's younger brother",
+       "id": "p45cb329d3daf",
+       "jyutping": "kau5 zai2",
+       "note": "Referring; address varies."
+      },
+      {
+       "chinese": "大姨",
+       "english": "wife's elder sister",
+       "id": "pa846c0603730",
+       "jyutping": "daai6 ji1",
+       "note": "Referring; address varies."
+      },
+      {
+       "chinese": "姨仔",
+       "english": "wife's younger sister",
+       "id": "pd8a1dc331154",
+       "jyutping": "ji1 zai2",
+       "note": "Referring; address varies."
+      },
+      {
+       "chinese": "舅嫂",
+       "english": "wife's brother's wife",
+       "id": "p73c5abeee54e",
+       "jyutping": "kau5 sou2"
+      },
+      {
+       "chinese": "連襟",
+       "english": "husband of your wife's sister",
+       "id": "p21c44e5ee31a",
+       "jyutping": "lin4 kam1",
+       "note": "The two of you are 連襟 to each other."
+      }
+     ],
+     "title": "Wife's siblings"
+    },
+    {
+     "kind": "ex",
+     "phrases": [
+      {
+       "chinese": "內姪",
+       "english": "wife's brother's son",
+       "id": "p3938fb8e2127",
+       "jyutping": "noi6 zat6",
+       "note": "Her side of the family."
+      },
+      {
+       "chinese": "姨甥",
+       "english": "wife's sister's child",
+       "id": "p6b5268746c9e",
+       "jyutping": "ji4 sang1"
+      },
+      {
+       "chinese": "公公",
+       "english": "maternal grandfather",
+       "id": "p54652239d0cd",
+       "jyutping": "gung1 gung1",
+       "note": "Her viewpoint; used by her and by children for her mother's father."
+      },
+      {
+       "chinese": "婆婆",
+       "english": "maternal grandmother",
+       "id": "p2071d05f06ee",
+       "jyutping": "po4 po2",
+       "note": "Her viewpoint; used for her mother's mother."
+      },
+      {
+       "chinese": "爺爺",
+       "english": "paternal grandfather",
+       "id": "p757d060395d6",
+       "jyutping": "je4 je2",
+       "note": "Her viewpoint; used for her father's father."
+      },
+      {
+       "chinese": "嫲嫲",
+       "english": "paternal grandmother",
+       "id": "p884d11d280c9",
+       "jyutping": "maa4 maa4",
+       "note": "Her viewpoint; used for her father's mother."
+      }
+     ],
+     "title": "Nieces, nephews and grandparents"
+    },
+    {
+     "kind": "ex",
+     "phrases": [
+      {
+       "chinese": "女婿",
+       "english": "son-in-law",
+       "id": "p3cafd6e026c3",
+       "jyutping": "neoi5 sai3",
+       "note": "What her parents say when introducing you."
+      },
+      {
+       "chinese": "姑爺",
+       "english": "son-in-law",
+       "id": "p99e163c7d417",
+       "jyutping": "gu1 je4",
+       "note": "Another word for it, often used in speech."
+      },
+      {
+       "chinese": "佢係我女婿。",
+       "english": "He's my son-in-law.",
+       "id": "pea498e14768f",
+       "jyutping": "keoi5 hai6 ngo5 neoi5 sai3.",
+       "note": "What they might say about you."
+      },
+      {
+       "chinese": "我係佢哋嘅女婿。",
+       "english": "I'm their son-in-law.",
+       "id": "pb808dfd24b63",
+       "jyutping": "ngo5 hai6 keoi5 dei6 ge3 neoi5 sai3."
+      }
+     ],
+     "title": "What they call you"
+    },
+    {
+     "kind": "ex",
+     "phrases": [
+      {
+       "chinese": "我太太",
+       "english": "my wife",
+       "id": "p65b51d4eb3c0",
+       "jyutping": "ngo5 taai3 taai2",
+       "note": "The common, polite way to say it."
+      },
+      {
+       "chinese": "我老婆",
+       "english": "my wife [casual]",
+       "id": "pb89ab65664ae",
+       "jyutping": "ngo5 lou5 po4"
+      },
+      {
+       "chinese": "佢係我太太嘅家姐。",
+       "english": "She's my wife's older sister.",
+       "id": "p6888964a39b8",
+       "jyutping": "keoi5 hai6 ngo5 taai3 taai2 ge3 gaa1 ze1."
+      },
+      {
+       "chinese": "佢係我太太嘅細佬。",
+       "english": "He's my wife's younger brother.",
+       "id": "pb8339241b132",
+       "jyutping": "keoi5 hai6 ngo5 taai3 taai2 ge3 sai3 lou2."
+      }
+     ],
+     "title": "Talking about your wife's family"
+    }
+   ],
+   "summary": "What to call your in-laws, and what they may call you.",
+   "title": "Family and Kinship"
+  },
+  {
+   "chapters": [
+    18,
+    22,
+    23
+   ],
+   "icon": "bubble.left.and.bubble.right",
+   "id": "small-talk-and-feelings",
+   "intro": "The questions you'll be asked at every gathering, with answers you can build on. Add a second sentence to each answer; that is how small talk becomes conversation.",
+   "sections": [
+    {
+     "kind": "ex",
+     "phrases": [
+      {
+       "chinese": "你做乜嘢工作呀？",
+       "english": "What work do you do?",
+       "id": "p853b4fbda8fb",
+       "jyutping": "nei5 zou6 mat1 je5 gung1 zok3 aa3?"
+      },
+      {
+       "chinese": "返工辛唔辛苦呀？",
+       "english": "Is work tiring?",
+       "id": "p63d6d2d7b305",
+       "jyutping": "faan1 gung1 san1 m4 san1 fu2 aa3?"
+      },
+      {
+       "chinese": "你瘦咗喎。",
+       "english": "You've lost weight.",
+       "id": "p7a0d257369a9",
+       "jyutping": "nei5 sau3 zo2 wo3.",
+       "note": "A very common elder observation, said with concern."
+      },
+      {
+       "chinese": "你份工好唔好呀？",
+       "english": "Is your job good?",
+       "id": "p1d1f42a16a44",
+       "jyutping": "nei5 fan6 gung1 hou2 m4 hou2 aa3?"
+      },
+      {
+       "chinese": "最近點呀？",
+       "english": "How have you been lately?",
+       "id": "p0b99402296b6",
+       "jyutping": "zeoi3 gan6 dim2 aa3?"
+      }
+     ],
+     "title": "Questions you'll hear"
+    },
+    {
+     "kind": "ex",
+     "phrases": [
+      {
+       "chinese": "我係工程師。",
+       "english": "I'm an engineer.",
+       "id": "p5165bce7af3a",
+       "jyutping": "ngo5 hai6 gung1 cing4 si1."
+      },
+      {
+       "chinese": "我做軟件嘅。",
+       "english": "I work in software.",
+       "id": "p384971ad86cc",
+       "jyutping": "ngo5 zou6 jyun5 gin2 ge3."
+      },
+      {
+       "chinese": "我喺間汽車公司做嘢。",
+       "english": "I work at a car company.",
+       "id": "pc026eec0af5f",
+       "jyutping": "ngo5 hai2 gaan1 hei3 ce1 gung1 si1 zou6 je5."
+      },
+      {
+       "chinese": "我哋整電動車。",
+       "english": "We make electric cars.",
+       "id": "p9fe70a1d24de",
+       "jyutping": "ngo5 dei6 zing2 din6 dung6 ce1.",
+       "note": "lit. we make electric vehicle."
+      },
+      {
+       "chinese": "我寫程式。",
+       "english": "I write code.",
+       "id": "pc2f48dd7edaf",
+       "jyutping": "ngo5 se2 cing4 sik1.",
+       "note": "lit. I write programs."
+      }
+     ],
+     "title": "Your work"
+    },
+    {
+     "kind": "ex",
+     "phrases": [
+      {
+       "chinese": "都幾好。",
+       "english": "Pretty good.",
+       "id": "p5efbb3c42bb7",
+       "jyutping": "dou1 gei2 hou2."
+      },
+      {
+       "chinese": "今日好忙。",
+       "english": "I'm busy today.",
+       "id": "pc8b2148d5894",
+       "jyutping": "gam1 jat6 hou2 mong4."
+      },
+      {
+       "chinese": "我鍾意音樂。",
+       "english": "I like music.",
+       "id": "p8865daf1cee5",
+       "jyutping": "ngo5 zung1 ji3 jam1 ngok6."
+      },
+      {
+       "chinese": "我識彈琴。",
+       "english": "I can play the piano.",
+       "id": "pe09ef4e10d16",
+       "jyutping": "ngo5 sik1 taan4 kam4.",
+       "note": "彈琴 is the general \"play a keyboard/string instrument\"; say your own instrument if different."
+      },
+      {
+       "chinese": "今個禮拜好多嘢做。",
+       "english": "I've had a lot to do this week.",
+       "id": "p6834fe96515b",
+       "jyutping": "gam1 go3 lai5 baai3 hou2 do1 je5 zou6."
+      }
+     ],
+     "title": "Answers to build on"
+    },
+    {
+     "kind": "ex",
+     "phrases": [
+      {
+       "chinese": "我好開心。",
+       "english": "I'm very happy.",
+       "id": "p830c52e59fbc",
+       "jyutping": "ngo5 hou2 hoi1 sam1."
+      },
+      {
+       "chinese": "我好攰。",
+       "english": "I'm so tired.",
+       "id": "pdff237c0f4a3",
+       "jyutping": "ngo5 hou2 gui6."
+      },
+      {
+       "chinese": "我肚餓。",
+       "english": "I'm hungry.",
+       "id": "p736d719b2cc5",
+       "jyutping": "ngo5 tou5 ngo6.",
+       "note": "lit. stomach hungry."
+      },
+      {
+       "chinese": "我有啲擔心。",
+       "english": "I'm a bit worried.",
+       "id": "pa1b5e569bed8",
+       "jyutping": "ngo5 jau5 di1 daam1 sam1."
+      },
+      {
+       "chinese": "我好鍾意。",
+       "english": "I really like it.",
+       "id": "p8aaf8869a29b",
+       "jyutping": "ngo5 hou2 zung1 ji3."
+      }
+     ],
+     "title": "Feelings"
+    },
+    {
+     "kind": "ex",
+     "phrases": [
+      {
+       "chinese": "係咩？",
+       "english": "Really?",
+       "id": "p6619a8e2a952",
+       "jyutping": "hai6 me1?",
+       "note": "Rising tone; a gentle prompt to keep going."
+      },
+      {
+       "chinese": "真㗎？",
+       "english": "Is that so?",
+       "id": "p973afc6d3955",
+       "jyutping": "zan1 gaa3?",
+       "note": "Slightly more surprised."
+      },
+      {
+       "chinese": "好嘢！",
+       "english": "Great!",
+       "id": "p409667b20223",
+       "jyutping": "hou2 je5!"
+      },
+      {
+       "chinese": "咁呀。",
+       "english": "I see. / Is that so.",
+       "id": "p84c2cc0f5d29",
+       "jyutping": "gam3 aa3."
+      },
+      {
+       "chinese": "好犀利呀。",
+       "english": "That's impressive.",
+       "id": "pc01ec1cbd4b1",
+       "jyutping": "hou2 sai1 lei6 aa3."
+      }
+     ],
+     "title": "Reacting while they talk"
+    },
+    {
+     "kind": "ex",
+     "phrases": [
+      {
+       "chinese": "今日好天。",
+       "english": "It's a nice day.",
+       "id": "p6a76ab596a28",
+       "jyutping": "gam1 jat6 hou2 tin1."
+      },
+      {
+       "chinese": "今日好凍。",
+       "english": "It's cold today.",
+       "id": "p703e5f32be2e",
+       "jyutping": "gam1 jat6 hou2 dung3."
+      },
+      {
+       "chinese": "你呢？",
+       "english": "And you?",
+       "id": "p6f4c74b4f7dc",
+       "jyutping": "nei5 ne1?",
+       "note": "Hand the question back."
+      },
+      {
+       "chinese": "你哋呢？",
+       "english": "And all of you?",
+       "id": "p787b70b056ae",
+       "jyutping": "nei5 dei6 ne1?"
+      }
+     ],
+     "title": "The weather and everyday chat"
+    }
+   ],
+   "summary": "Questions elders ask, good answers, and quick reactions.",
+   "title": "Small Talk and Feelings"
+  },
+  {
+   "chapters": [
+    24,
+    14,
+    19
+   ],
+   "icon": "heart",
+   "id": "couple-talk",
+   "intro": "Everyday home talk to use in your daily Cantonese hour. Short and affectionate beats perfect.",
+   "sections": [
+    {
+     "kind": "ex",
+     "phrases": [
+      {
+       "chinese": "今晚食乜嘢呀？",
+       "english": "What shall we eat tonight?",
+       "id": "pa5e588ca54a3",
+       "jyutping": "gam1 maan5 sik6 mat1 je5 aa3?"
+      },
+      {
+       "chinese": "聽日我哋去邊度呀？",
+       "english": "Where shall we go tomorrow?",
+       "id": "p3685af3dc9ee",
+       "jyutping": "ting1 jat6 ngo5 dei6 heoi3 bin1 dou6 aa3?"
+      },
+      {
+       "chinese": "你幾點返嚟呀？",
+       "english": "What time will you be back?",
+       "id": "pb942cfc89bd6",
+       "jyutping": "nei5 gei2 dim2 faan1 lai4 aa3?"
+      },
+      {
+       "chinese": "我七點返到屋企。",
+       "english": "I'll be home at seven.",
+       "id": "p41e8919e0f30",
+       "jyutping": "ngo5 cat1 dim2 faan1 dou3 uk1 kei2."
+      },
+      {
+       "chinese": "今個週末有冇嘢做呀？",
+       "english": "Do you have anything on this weekend?",
+       "id": "p6e7e4e760a42",
+       "jyutping": "gam1 go3 zau1 mut6 jau5 mou5 je5 zou6 aa3?"
+      }
+     ],
+     "title": "Plans"
+    },
+    {
+     "kind": "ex",
+     "phrases": [
+      {
+       "chinese": "我去買餸。",
+       "english": "I'm going to buy groceries.",
+       "id": "p0047a889a2ea",
+       "jyutping": "ngo5 heoi3 maai5 sung3."
+      },
+      {
+       "chinese": "你有冇嘢要買呀？",
+       "english": "Do you need anything?",
+       "id": "p31bb18c06f91",
+       "jyutping": "nei5 jau5 mou5 je5 jiu3 maai5 aa3?"
+      },
+      {
+       "chinese": "我煮飯，你洗碗。",
+       "english": "I'll cook, you wash up.",
+       "id": "p8b8337de8ba8",
+       "jyutping": "ngo5 zyu2 faan6, nei5 sai2 wun2."
+      },
+      {
+       "chinese": "我去倒垃圾。",
+       "english": "I'm going to take out the rubbish.",
+       "id": "p5f6a7e286634",
+       "jyutping": "ngo5 heoi3 dou2 laap6 saap3."
+      },
+      {
+       "chinese": "我洗咗衫喇。",
+       "english": "I've done the laundry.",
+       "id": "p65a4089c5b1b",
+       "jyutping": "ngo5 sai2 zo2 saam1 laa3."
+      },
+      {
+       "chinese": "你可唔可以幫我？",
+       "english": "Could you help me?",
+       "id": "p219130e802c3",
+       "jyutping": "nei5 ho2 m4 ho2 ji5 bong1 ngo5?"
+      }
+     ],
+     "title": "Chores and errands"
+    },
+    {
+     "kind": "ex",
+     "phrases": [
+      {
+       "chinese": "我愛你。",
+       "english": "I love you.",
+       "id": "p8f4344dada5d",
+       "jyutping": "ngo5 oi3 nei5."
+      },
+      {
+       "chinese": "我好掛住你。",
+       "english": "I miss you.",
+       "id": "p5b7e1a32e189",
+       "jyutping": "ngo5 hou2 gwaa3 zyu6 nei5."
+      },
+      {
+       "chinese": "辛苦晒你。",
+       "english": "Thanks for all your hard work.",
+       "id": "pc2ae889e0b58",
+       "jyutping": "san1 fu2 saai3 nei5.",
+       "note": "lit. hard-work completely you."
+      },
+      {
+       "chinese": "嚟，抱一抱。",
+       "english": "Come here, a hug.",
+       "id": "p553124f94d25",
+       "jyutping": "lai4, pou5 jat1 pou5."
+      },
+      {
+       "chinese": "你今日好靚。",
+       "english": "You look lovely today.",
+       "id": "p93a60136a364",
+       "jyutping": "nei5 gam1 jat6 hou2 leng3."
+      }
+     ],
+     "title": "Affection"
+    },
+    {
+     "kind": "ex",
+     "phrases": [
+      {
+       "chinese": "我哋講一個鐘廣東話啦。",
+       "english": "Let's speak Cantonese for an hour.",
+       "id": "p75e9a9dfcfaa",
+       "jyutping": "ngo5 dei6 gong2 jat1 go3 zung1 gwong2 dung1 waa2 laa1."
+      },
+      {
+       "chinese": "你教我講呢句嘢。",
+       "english": "Teach me how to say this.",
+       "id": "p836adc465491",
+       "jyutping": "nei5 gaau3 ngo5 gong2 ni1 geoi3 je5."
+      },
+      {
+       "chinese": "我講得啱唔啱呀？",
+       "english": "Did I say that right?",
+       "id": "p8d8ae12a7fe1",
+       "jyutping": "ngo5 gong2 dak1 ngaam1 m4 ngaam1 aa3?"
+      },
+      {
+       "chinese": "你講慢啲，唔該。",
+       "english": "Speak slower, please.",
+       "id": "p25939fa595e3",
+       "jyutping": "nei5 gong2 maan6 di1, m4 goi1."
+      },
+      {
+       "chinese": "今日我學咗一句新嘢。",
+       "english": "I learned a new sentence today.",
+       "id": "p5ba22d661284",
+       "jyutping": "gam1 jat6 ngo5 hok6 zo2 jat1 geoi3 san1 je5."
+      }
+     ],
+     "title": "Cantonese hour"
+    }
+   ],
+   "summary": "Plans, chores, errands and affection to practise with your wife.",
+   "title": "Couple Talk"
+  },
+  {
+   "chapters": [
+    24,
+    20
+   ],
+   "icon": "figure.and.child.holdinghands",
+   "id": "baby-and-toddler",
+   "intro": "Short, warm phrases for talking to a baby and about one. Repeat them in the same routines and the child hears them every day.",
+   "sections": [
+    {
+     "kind": "ex",
+     "phrases": [
+      {
+       "chinese": "我太太有咗喇。",
+       "english": "My wife is pregnant.",
+       "id": "pa94c4628bfa2",
+       "jyutping": "ngo5 taai3 taai2 jau5 zo2 laa3.",
+       "note": "lit. my wife has-it-now."
+      },
+      {
+       "chinese": "預產期係幾時呀？",
+       "english": "When is the due date?",
+       "id": "pc37e9431bab9",
+       "jyutping": "jyu6 caan2 kei4 hai6 gei2 si4 aa3?"
+      },
+      {
+       "chinese": "你覺得點呀？",
+       "english": "How are you feeling?",
+       "id": "p4b7409ce96c6",
+       "jyutping": "nei5 gok3 dak1 dim2 aa3?"
+      },
+      {
+       "chinese": "坐低休息吓啦。",
+       "english": "Sit down and rest a while.",
+       "id": "p84ee4dc7f55f",
+       "jyutping": "co5 dai1 jau1 sik1 haa5 laa1."
+      }
+     ],
+     "title": "Pregnancy"
+    },
+    {
+     "kind": "ex",
+     "phrases": [
+      {
+       "chinese": "瞓覺喇。",
+       "english": "Time to sleep.",
+       "id": "p2ab0c5e84d8a",
+       "jyutping": "fan3 gaau3 laa3."
+      },
+      {
+       "chinese": "瞓啦，乖。",
+       "english": "Go to sleep, good one.",
+       "id": "pe1506f83189a",
+       "jyutping": "fan3 laa1, gwaai1."
+      },
+      {
+       "chinese": "你想瞓喇？",
+       "english": "Are you sleepy?",
+       "id": "pd6931470d84b",
+       "jyutping": "nei5 soeng2 fan3 laa3?"
+      },
+      {
+       "chinese": "晚安。",
+       "english": "Good night.",
+       "id": "p7f6a9416f41d",
+       "jyutping": "maan5 on1."
+      }
+     ],
+     "title": "Sleep"
+    },
+    {
+     "kind": "ex",
+     "phrases": [
+      {
+       "chinese": "沖奶喇。",
+       "english": "I'll make the milk.",
+       "id": "p1b1a3bd3a861",
+       "jyutping": "cung1 naai5 laa3."
+      },
+      {
+       "chinese": "食奶喇。",
+       "english": "Time for milk.",
+       "id": "p4e12bbef0294",
+       "jyutping": "sik6 naai5 laa3."
+      },
+      {
+       "chinese": "食飽未呀？",
+       "english": "Have you had enough?",
+       "id": "p88e2b92062cf",
+       "jyutping": "sik6 baau2 mei6 aa3?"
+      },
+      {
+       "chinese": "慢慢食。",
+       "english": "Eat slowly.",
+       "id": "p04c68121f97a",
+       "jyutping": "maan6 maan2 sik6."
+      },
+      {
+       "chinese": "好好食呀？",
+       "english": "Is it yummy?",
+       "id": "p1cc4685b7069",
+       "jyutping": "hou2 hou2 sik6 aa3?"
+      }
+     ],
+     "title": "Feeding"
+    },
+    {
+     "kind": "ex",
+     "phrases": [
+      {
+       "chinese": "換尿片喇。",
+       "english": "Time to change your nappy.",
+       "id": "pc0e440e72ffa",
+       "jyutping": "wun6 niu6 pin2 laa3."
+      },
+      {
+       "chinese": "沖涼喇。",
+       "english": "Bath time.",
+       "id": "p3ea8ca315565",
+       "jyutping": "cung1 loeng4 laa3."
+      },
+      {
+       "chinese": "洗手喇。",
+       "english": "Wash your hands.",
+       "id": "p9bfa401b04ae",
+       "jyutping": "sai2 sau2 laa3."
+      },
+      {
+       "chinese": "刷牙喇。",
+       "english": "Brush your teeth.",
+       "id": "pc49ff345e16c",
+       "jyutping": "caat3 ngaa4 laa3."
+      }
+     ],
+     "title": "Nappies and bath"
+    },
+    {
+     "kind": "ex",
+     "phrases": [
+      {
+       "chinese": "唔好喊。",
+       "english": "Don't cry.",
+       "id": "p2c19d080cb99",
+       "jyutping": "m4 hou2 haam3."
+      },
+      {
+       "chinese": "我喺度。",
+       "english": "I'm here.",
+       "id": "pda0cb8e4ca85",
+       "jyutping": "ngo5 hai2 dou6."
+      },
+      {
+       "chinese": "嚟，我抱你。",
+       "english": "Come, I'll hold you.",
+       "id": "p7115c1b1ddae",
+       "jyutping": "lai4, ngo5 pou5 nei5."
+      },
+      {
+       "chinese": "冇事㗎喇。",
+       "english": "It's all right now.",
+       "id": "pb035bca2c5c1",
+       "jyutping": "mou5 si6 gaa3 laa3."
+      }
+     ],
+     "title": "Comfort"
+    },
+    {
+     "kind": "ex",
+     "phrases": [
+      {
+       "chinese": "你好叻呀！",
+       "english": "Well done!",
+       "id": "p98ffc34dfcb4",
+       "jyutping": "nei5 hou2 lik1 aa3!",
+       "note": "lit. you very clever."
+      },
+      {
+       "chinese": "乖乖。",
+       "english": "Good boy / good girl.",
+       "id": "pcad3477257c2",
+       "jyutping": "gwaai1 gwaai1."
+      },
+      {
+       "chinese": "講故仔俾你聽。",
+       "english": "I'll tell you a story.",
+       "id": "p5926de38d2bd",
+       "jyutping": "gong2 gu3 zai2 bei2 nei5 teng1."
+      },
+      {
+       "chinese": "我哋唱歌啦。",
+       "english": "Let's sing a song.",
+       "id": "pd1493efb465e",
+       "jyutping": "ngo5 dei6 coeng3 go1 laa1."
+      }
+     ],
+     "title": "Praise and play"
+    },
+    {
+     "kind": "ex",
+     "phrases": [
+      {
+       "chinese": "小心啲。",
+       "english": "Be careful.",
+       "id": "p09facc60a465",
+       "jyutping": "siu2 sam1 di1."
+      },
+      {
+       "chinese": "唔好跑。",
+       "english": "Don't run.",
+       "id": "pef8cf8f4d329",
+       "jyutping": "m4 hou2 paau2."
+      },
+      {
+       "chinese": "好熱，唔好摸。",
+       "english": "Hot, don't touch.",
+       "id": "pe467c0559dad",
+       "jyutping": "hou2 jit6, m4 hou2 mo2."
+      }
+     ],
+     "title": "Safety"
+    }
+   ],
+   "summary": "Pregnancy, feeding, sleep, bath time, comfort and praise.",
+   "title": "Baby and Toddler"
+  },
+  {
+   "chapters": [
+    17,
+    22
+   ],
+   "icon": "leaf",
+   "id": "viet-chinese-kitchen",
+   "intro": "Dictionary names for dishes and ingredients. Your family may use a different word, a Vietnamese word or an English one for the same food, so treat these as a starting point and log what you actually hear. <!-- allow: 條=tiu2 -->",
+   "sections": [
+    {
+     "kind": "ex",
+     "phrases": [
+      {
+       "chinese": "越南河粉",
+       "english": "pho (Vietnamese rice noodles)",
+       "id": "p637dda148774",
+       "jyutping": "jyut6 naam4 ho2 fan2",
+       "note": "Confidence: high. 河粉 is a general rice-noodle word."
+      },
+      {
+       "chinese": "檬粉",
+       "english": "bun, rice vermicelli",
+       "id": "p729c186f1c7f",
+       "jyutping": "mung1 fan2",
+       "note": "Confidence: medium-high; the name comes from Vietnamese bun."
+      },
+      {
+       "chinese": "粿條",
+       "english": "flat rice-noodle dish such as hu tieu",
+       "id": "padcf80ef046f",
+       "jyutping": "gwo2 tiu2",
+       "note": "Confidence: medium; a related rice-noodle term, family usage may differ."
+      },
+      {
+       "chinese": "金邊粉",
+       "english": "Phnom Penh noodles",
+       "id": "p7744cf43bcc9",
+       "jyutping": "gam1 bin1 fan2",
+       "note": "Confidence: medium; a noodle name."
+      },
+      {
+       "chinese": "米粉",
+       "english": "thin rice noodles",
+       "id": "p1fd51f402353",
+       "jyutping": "mai5 fan2",
+       "note": "Confidence: high."
+      },
+      {
+       "chinese": "米線",
+       "english": "rice noodles (thin, round)",
+       "id": "p3a5558130b08",
+       "jyutping": "mai5 sin3",
+       "note": "Confidence: medium; a general noodle name."
+      }
+     ],
+     "title": "Noodles"
+    },
+    {
+     "kind": "ex",
+     "phrases": [
+      {
+       "chinese": "法包",
+       "english": "baguette / banh mi bread",
+       "id": "p2de3694ba859",
+       "jyutping": "faat3 baau1",
+       "note": "Confidence: high."
+      },
+      {
+       "chinese": "春卷",
+       "english": "fried spring roll",
+       "id": "pea10854abdc5",
+       "jyutping": "ceon1 gyun2",
+       "note": "Confidence: high."
+      },
+      {
+       "chinese": "越南春捲",
+       "english": "fresh Vietnamese rolls",
+       "id": "pc1538af609ff",
+       "jyutping": "jyut6 naam4 ceon1 gyun2",
+       "note": "Confidence: medium; separates them from the fried roll."
+      },
+      {
+       "chinese": "糯米紙",
+       "english": "rice paper wrapper",
+       "id": "pf1f32fde9f0e",
+       "jyutping": "no6 mai5 zi2",
+       "note": "Confidence: medium; confirm this is the wrapper your family means."
+      },
+      {
+       "chinese": "越南煎餅",
+       "english": "Vietnamese crispy pancake (banh xeo)",
+       "id": "p5da8a727f8ab",
+       "jyutping": "jyut6 naam4 zin1 beng2",
+       "note": "Confidence: medium."
+      }
+     ],
+     "title": "Bread, rolls and wraps"
+    },
+    {
+     "kind": "ex",
+     "phrases": [
+      {
+       "chinese": "魚露",
+       "english": "fish sauce",
+       "id": "p035f9533d0b8",
+       "jyutping": "jyu4 lou6",
+       "note": "Confidence: high."
+      },
+      {
+       "chinese": "香茅",
+       "english": "lemongrass",
+       "id": "p4ac7400aec73",
+       "jyutping": "hoeng1 maau4",
+       "note": "Confidence: high. Some speakers say maau2."
+      },
+      {
+       "chinese": "九層塔",
+       "english": "Thai basil",
+       "id": "p5cd891db482b",
+       "jyutping": "gau2 cang4 taap3",
+       "note": "Confidence: high."
+      },
+      {
+       "chinese": "薄荷",
+       "english": "mint",
+       "id": "p90cff219b99a",
+       "jyutping": "bok6 ho4",
+       "note": "Confidence: high."
+      },
+      {
+       "chinese": "芫荽",
+       "english": "coriander, cilantro",
+       "id": "p03c7275eb35b",
+       "jyutping": "jyun4 seoi1",
+       "note": "Confidence: high; many people say jyun4 sai1."
+      },
+      {
+       "chinese": "豆芽",
+       "english": "bean sprouts",
+       "id": "p78f89593a29b",
+       "jyutping": "dau6 ngaa4",
+       "note": "Confidence: high."
+      }
+     ],
+     "title": "Herbs and sauces"
+    },
+    {
+     "kind": "ex",
+     "phrases": [
+      {
+       "chinese": "牛腩",
+       "english": "beef brisket",
+       "id": "pebcb7e94f62f",
+       "jyutping": "ngau4 naam5",
+       "note": "Confidence: high."
+      },
+      {
+       "chinese": "蝦米",
+       "english": "dried shrimp",
+       "id": "p01d134682559",
+       "jyutping": "haa1 mai5",
+       "note": "Confidence: high."
+      },
+      {
+       "chinese": "魚蛋",
+       "english": "fish ball",
+       "id": "p70c3645aeaef",
+       "jyutping": "jyu4 daan2",
+       "note": "Confidence: high."
+      },
+      {
+       "chinese": "咖喱",
+       "english": "curry",
+       "id": "pb3c2bb3ae13e",
+       "jyutping": "gaa3 lei1",
+       "note": "Confidence: high."
+      },
+      {
+       "chinese": "越南咖啡",
+       "english": "Vietnamese coffee",
+       "id": "pa041c07c9bd9",
+       "jyutping": "jyut6 naam4 gaa3 fe1",
+       "note": "Confidence: medium."
+      }
+     ],
+     "title": "Meat and other staples"
+    },
+    {
+     "kind": "ex",
+     "phrases": [
+      {
+       "chinese": "呢碗係乜嘢粉呀？",
+       "english": "What noodles are in this bowl?",
+       "id": "pa43be3373219",
+       "jyutping": "ni1 wun2 hai6 mat1 je5 fan2 aa3?"
+      },
+      {
+       "chinese": "你煮咗乜嘢呀？",
+       "english": "What did you cook?",
+       "id": "pd0a68df0274a",
+       "jyutping": "nei5 zyu2 zo2 mat1 je5 aa3?"
+      },
+      {
+       "chinese": "好香，有啲九層塔。",
+       "english": "It smells good, there's Thai basil.",
+       "id": "p012fd4fc94dd",
+       "jyutping": "hou2 hoeng1, jau5 di1 gau2 cang4 taap3."
+      },
+      {
+       "chinese": "可唔可以加啲魚露？",
+       "english": "Could I add some fish sauce?",
+       "id": "p72719f5b55ff",
+       "jyutping": "ho2 m4 ho2 ji5 gaa1 di1 jyu4 lou6?"
+      },
+      {
+       "chinese": "你哋屋企叫呢個做乜嘢呀？",
+       "english": "What does your family call this?",
+       "id": "p6535a4eaee99",
+       "jyutping": "nei5 dei6 uk1 kei2 giu3 ni1 go3 zou6 mat1 je5 aa3?"
+      }
+     ],
+     "title": "Talking about it"
+    }
+   ],
+   "summary": "Cantonese names for noodles, herbs and sauces a Vietnamese-Chinese family may cook.",
+   "title": "Viet-Chinese Kitchen"
+  }
+ ],
+ "generatedAt": "src-153f25908b10",
+ "sounds": [
+  {
+   "id": "ng-initial",
+   "misleads": "English only uses \"ng\" at the end of syllables, so your mouth expects a vowel before it. You may also insert a \"g\", saying \"n-go\". Keep it one smooth nasal glide into the vowel. Some speakers drop this sound altogether (see the last lesson), but it is worth getting right.",
+   "sections": [
+    {
+     "kind": "ex",
+     "phrases": [
+      {
+       "chinese": "我",
+       "english": "I, me",
+       "id": "pd2ec17ab17d4",
+       "jyutping": "ngo5"
+      },
+      {
+       "chinese": "牛",
+       "english": "cow, beef",
+       "id": "pa83dd7e32a30",
+       "jyutping": "ngau4"
+      },
+      {
+       "chinese": "銀",
+       "english": "silver, money",
+       "id": "pe21323ff211c",
+       "jyutping": "ngan4"
+      },
+      {
+       "chinese": "眼",
+       "english": "eye",
+       "id": "pa785051420e1",
+       "jyutping": "ngaan5"
+      },
+      {
+       "chinese": "牙",
+       "english": "tooth",
+       "id": "p04ae0e23706b",
+       "jyutping": "ngaa4"
+      },
+      {
+       "chinese": "餓",
+       "english": "hungry",
+       "id": "p98699375591c",
+       "jyutping": "ngo6"
+      }
+     ],
+     "title": "Practice words"
+    },
+    {
+     "kind": "pairs",
+     "phrases": [
+      {
+       "chinese": "愛",
+       "english": "love",
+       "id": "pec1fe3ff81a3",
+       "jyutping": "oi3"
+      },
+      {
+       "chinese": "外",
+       "english": "outside",
+       "id": "p0c85a53df1a0",
+       "jyutping": "ngoi6"
+      },
+      {
+       "chinese": "安",
+       "english": "peaceful",
+       "id": "p2a6209137720",
+       "jyutping": "on1"
+      },
+      {
+       "chinese": "岸",
+       "english": "shore",
+       "id": "p7d4e65608b84",
+       "jyutping": "ngon6"
+      },
+      {
+       "chinese": "阿",
+       "english": "prefix before a name or family title",
+       "id": "p99e391e6e0fd",
+       "jyutping": "aa3"
+      },
+      {
+       "chinese": "牙",
+       "english": "tooth",
+       "id": "p04ae0e23706b",
+       "jyutping": "ngaa4"
+      }
+     ],
+     "title": "Plain vs ng-"
+    }
+   ],
+   "steps": [
+    "Say \"singing\" slowly and freeze on the last \"ng\". Notice the back of your tongue pressed up against the soft palate, and air flowing through your nose.",
+    "Keep your tongue exactly there and hum. This is the \"ng\" position.",
+    "Say \"sing-ah\" and then cut off the \"si\". What is left is \"ngah\", which is close to the start of **ngo5** (I, me).",
+    "Now start with the tongue already in place: hum \"ng\", then release straight into the vowel without a \"g\" sound. There is no hard \"g\" in it.",
+    "Practise on the word alone, then in a phrase: **ngo5 sik6 faan6** (I eat)."
+   ],
+   "tagline": "The \"ng\" of \"singing\", moved to the start of the word.",
+   "target": "ng",
+   "title": "The ng- start"
+  },
+  {
+   "id": "z-vs-c",
+   "misleads": "Your ear files this sound under \"ch\" or \"j\" because English has no unaspirated version. Some speakers also pronounce z and c a little further back, which sounds more like a soft \"j\" or \"ch\", especially before certain vowels; this varies by speaker and vowel. Both are understood. Pick one clean z and use it consistently.",
+   "sections": [
+    {
+     "kind": "ex",
+     "phrases": [
+      {
+       "chinese": "多謝",
+       "english": "thank you",
+       "id": "pf409924f2b2c",
+       "jyutping": "do1 ze6"
+      },
+      {
+       "chinese": "紙",
+       "english": "paper",
+       "id": "pc7e588e5f748",
+       "jyutping": "zi2"
+      },
+      {
+       "chinese": "早",
+       "english": "early",
+       "id": "p4e0bbad87325",
+       "jyutping": "zou2"
+      },
+      {
+       "chinese": "走",
+       "english": "to leave, to walk",
+       "id": "p3e0e54413b84",
+       "jyutping": "zau2"
+      },
+      {
+       "chinese": "煮",
+       "english": "to cook",
+       "id": "pea2e071734a5",
+       "jyutping": "zyu2"
+      }
+     ],
+     "title": "Practice words"
+    },
+    {
+     "kind": "pairs",
+     "phrases": [
+      {
+       "chinese": "早",
+       "english": "early",
+       "id": "p4e0bbad87325",
+       "jyutping": "zou2"
+      },
+      {
+       "chinese": "草",
+       "english": "grass",
+       "id": "p2a878f6b8520",
+       "jyutping": "cou2"
+      },
+      {
+       "chinese": "租",
+       "english": "to rent",
+       "id": "pb7f0f0750e35",
+       "jyutping": "zou1"
+      },
+      {
+       "chinese": "粗",
+       "english": "coarse, thick",
+       "id": "p901a7336f2d6",
+       "jyutping": "cou1"
+      },
+      {
+       "chinese": "紙",
+       "english": "paper",
+       "id": "pc7e588e5f748",
+       "jyutping": "zi2"
+      },
+      {
+       "chinese": "此",
+       "english": "this (written)",
+       "id": "p6c5597872ba9",
+       "jyutping": "ci2"
+      }
+     ],
+     "title": "z vs c"
+    }
+   ],
+   "steps": [
+    "Put your tongue tip just behind your upper teeth, where it sits for \"t\" and \"s\".",
+    "For z, press and release the air in a tiny burst with no puff of breath. Hold your hand in front of your mouth: you should feel almost nothing.",
+    "For c, make the same shape but release with a strong puff. Your hand should feel a clear gust.",
+    "Notice that z is not voiced like English \"z\" and not a puffed \"ch\" either; it is a plain, unaspirated stop followed by a hiss.",
+    "In **do1 ze6** (thank you), hold your tongue as for \"s\", start with a brief stop, then go into \"e\". Keep it short and light."
+   ],
+   "tagline": "Why do1 ze6 sounds like \"ch\" to you.",
+   "target": "z c",
+   "title": "The z and c in do1 ze6"
+  },
+  {
+   "id": "aspiration",
+   "misleads": "English b/d/g are voiced and p/t/k are puffed at the start of words. Cantonese b/d/g are unvoiced and unpuffed. Your English \"b\" is closer to a Cantonese b with a bit of voicing added; keep it plain.",
+   "sections": [
+    {
+     "kind": "ex",
+     "phrases": [
+      {
+       "chinese": "爸爸",
+       "english": "dad",
+       "id": "p69b4826ee235",
+       "jyutping": "baa4 baa1"
+      },
+      {
+       "chinese": "打",
+       "english": "to hit",
+       "id": "pe5b7a020435b",
+       "jyutping": "daa2"
+      },
+      {
+       "chinese": "高",
+       "english": "tall",
+       "id": "p27c24bf8e6d4",
+       "jyutping": "gou1"
+      }
+     ],
+     "title": "Practice words"
+    },
+    {
+     "kind": "pairs",
+     "phrases": [
+      {
+       "chinese": "霸",
+       "english": "to dominate",
+       "id": "p729fdc62e49b",
+       "jyutping": "baa3"
+      },
+      {
+       "chinese": "怕",
+       "english": "afraid",
+       "id": "p053f657b552c",
+       "jyutping": "paa3"
+      },
+      {
+       "chinese": "大",
+       "english": "big",
+       "id": "p15867c211e20",
+       "jyutping": "daai6"
+      },
+      {
+       "chinese": "太",
+       "english": "too, very",
+       "id": "p0cbc92e0836e",
+       "jyutping": "taai3"
+      },
+      {
+       "chinese": "瓜",
+       "english": "melon",
+       "id": "p6032a29ec982",
+       "jyutping": "gwaa1"
+      },
+      {
+       "chinese": "誇",
+       "english": "to boast",
+       "id": "p5466a4f90c76",
+       "jyutping": "kwaa1"
+      }
+     ],
+     "title": "Plain vs puffed"
+    }
+   ],
+   "steps": [
+    "Hold a thin strip of paper or your hand in front of your mouth.",
+    "Say b, d, g, gw as plain, soft sounds with almost no breath. Think of the \"p\" in \"spin\", the \"t\" in \"stop\", the \"k\" in \"sky\": there is hardly any puff.",
+    "Say p, t, k, kw with a strong release; the paper should flutter.",
+    "Keep your throat relaxed on all of them. Don't voice the b, d, g as in English \"bad\", \"dad\" and \"go\".",
+    "Practise pairs slowly, then in short phrases."
+   ],
+   "tagline": "Cantonese separates sounds by breath, not by voice.",
+   "target": "b p d t g k gw kw",
+   "title": "Puffs and no puffs"
+  },
+  {
+   "id": "long-aa-short-a",
+   "misleads": "English vowels don't depend on length, so both may sound like \"ah\". In Cantonese the difference changes the word: **saam1** (three) and **sam1** (heart).",
+   "sections": [
+    {
+     "kind": "ex",
+     "phrases": [
+      {
+       "chinese": "三",
+       "english": "three",
+       "id": "p6b895e0465d3",
+       "jyutping": "saam1"
+      },
+      {
+       "chinese": "心",
+       "english": "heart",
+       "id": "pd5c161f5e4c4",
+       "jyutping": "sam1"
+      },
+      {
+       "chinese": "街",
+       "english": "street",
+       "id": "p8a00f220cdf1",
+       "jyutping": "gaai1"
+      },
+      {
+       "chinese": "雞",
+       "english": "chicken",
+       "id": "p3f7298a0e03e",
+       "jyutping": "gai1"
+      }
+     ],
+     "title": "Practice words"
+    },
+    {
+     "kind": "pairs",
+     "phrases": [
+      {
+       "chinese": "三",
+       "english": "three",
+       "id": "p6b895e0465d3",
+       "jyutping": "saam1"
+      },
+      {
+       "chinese": "心",
+       "english": "heart",
+       "id": "pd5c161f5e4c4",
+       "jyutping": "sam1"
+      },
+      {
+       "chinese": "街",
+       "english": "street",
+       "id": "p8a00f220cdf1",
+       "jyutping": "gaai1"
+      },
+      {
+       "chinese": "雞",
+       "english": "chicken",
+       "id": "p3f7298a0e03e",
+       "jyutping": "gai1"
+      },
+      {
+       "chinese": "咸",
+       "english": "salty",
+       "id": "p40c93567e4ad",
+       "jyutping": "haam4"
+      },
+      {
+       "chinese": "含",
+       "english": "to hold in the mouth",
+       "id": "p7109c7be538c",
+       "jyutping": "ham4"
+      }
+     ],
+     "title": "aa vs a"
+    }
+   ],
+   "steps": [
+    "Say \"aa\" as a long open vowel, about twice as long as a short note.",
+    "For short \"a\", keep the mouth slightly more closed and clip it off quickly; it is more like the \"u\" in \"cup\".",
+    "Use a metronome: hold aa for two clicks, a for one.",
+    "Practise in words that end in -m, -n, -p, -t or -k, since the short a is common before those."
+   ],
+   "tagline": "A held note against a clipped one.",
+   "target": "aa a",
+   "title": "Long aa and short a"
+  },
+  {
+   "id": "final-stops",
+   "misleads": "English often releases final stops (\"cat-uh\"). In Cantonese they are held, unreleased. Leaving the release off also makes your speech sound shorter and cleaner.",
+   "sections": [
+    {
+     "kind": "ex",
+     "phrases": [
+      {
+       "chinese": "食",
+       "english": "to eat",
+       "id": "p7ebab544b58a",
+       "jyutping": "sik6"
+      },
+      {
+       "chinese": "十",
+       "english": "ten",
+       "id": "p6e389b5fbff7",
+       "jyutping": "sap6"
+      },
+      {
+       "chinese": "七",
+       "english": "seven",
+       "id": "pcce4524dce8f",
+       "jyutping": "cat1"
+      },
+      {
+       "chinese": "日",
+       "english": "day",
+       "id": "p09186f02c664",
+       "jyutping": "jat6"
+      },
+      {
+       "chinese": "學",
+       "english": "to learn",
+       "id": "p67a21d9b6dd9",
+       "jyutping": "hok6"
+      },
+      {
+       "chinese": "六",
+       "english": "six",
+       "id": "paa43f2f3aa10",
+       "jyutping": "luk6"
+      }
+     ],
+     "title": "Practice words"
+    },
+    {
+     "kind": "pairs",
+     "phrases": [
+      {
+       "chinese": "十",
+       "english": "ten",
+       "id": "p6e389b5fbff7",
+       "jyutping": "sap6"
+      },
+      {
+       "chinese": "食",
+       "english": "to eat",
+       "id": "p7ebab544b58a",
+       "jyutping": "sik6"
+      },
+      {
+       "chinese": "北",
+       "english": "north",
+       "id": "p281f0c5ec5e0",
+       "jyutping": "bak1"
+      },
+      {
+       "chinese": "筆",
+       "english": "pen",
+       "id": "pc87d24e79f22",
+       "jyutping": "bat1"
+      },
+      {
+       "chinese": "實",
+       "english": "solid, real",
+       "id": "pef15b165982c",
+       "jyutping": "sat6"
+      },
+      {
+       "chinese": "食",
+       "english": "to eat",
+       "id": "p7ebab544b58a",
+       "jyutping": "sik6"
+      }
+     ],
+     "title": "-p, -t, -k"
+    }
+   ],
+   "steps": [
+    "For -p, close your lips and stop; don't open them afterwards.",
+    "For -t, touch your tongue tip to the ridge behind the upper teeth and stop.",
+    "For -k, press the back of your tongue up against the soft palate and stop.",
+    "Keep the stop silent and quick. Don't add an extra vowel afterwards.",
+    "Say **sik6** (eat) and **sap6** (ten) and listen for the abrupt end, like a staccato note."
+   ],
+   "tagline": "Stop the sound without letting it out.",
+   "target": "p t k",
+   "title": "Endings: -p, -t, -k"
+  },
+  {
+   "id": "rounded-vowels",
+   "misleads": "English has no rounded front vowels, and \"yu\" is not \"you\". Jyutping yu is a single vowel; the \"y\" is not a consonant here.",
+   "sections": [
+    {
+     "kind": "ex",
+     "phrases": [
+      {
+       "chinese": "魚",
+       "english": "fish",
+       "id": "p7f70c808feb5",
+       "jyutping": "jyu4"
+      },
+      {
+       "chinese": "水",
+       "english": "water",
+       "id": "p958fc8139d39",
+       "jyutping": "seoi2"
+      },
+      {
+       "chinese": "去",
+       "english": "to go",
+       "id": "pdb116739732e",
+       "jyutping": "heoi3"
+      },
+      {
+       "chinese": "靴",
+       "english": "boot",
+       "id": "p5fb2af23abd2",
+       "jyutping": "hoe1"
+      },
+      {
+       "chinese": "豬",
+       "english": "pig",
+       "id": "p6e7f18843858",
+       "jyutping": "zyu1"
+      },
+      {
+       "chinese": "薑",
+       "english": "ginger",
+       "id": "p9a6c1ed9a627",
+       "jyutping": "goeng1"
+      }
+     ],
+     "title": "Practice words"
+    },
+    {
+     "kind": "pairs",
+     "phrases": [
+      {
+       "chinese": "魚",
+       "english": "fish",
+       "id": "p7f70c808feb5",
+       "jyutping": "jyu4"
+      },
+      {
+       "chinese": "移",
+       "english": "to move",
+       "id": "p90cb1de8b5a8",
+       "jyutping": "ji4"
+      },
+      {
+       "chinese": "水",
+       "english": "water",
+       "id": "p958fc8139d39",
+       "jyutping": "seoi2"
+      },
+      {
+       "chinese": "死",
+       "english": "to die",
+       "id": "p4122852cfbf4",
+       "jyutping": "sei2"
+      },
+      {
+       "chinese": "香",
+       "english": "fragrant",
+       "id": "p62c6622f17d9",
+       "jyutping": "hoeng1"
+      },
+      {
+       "chinese": "康",
+       "english": "healthy (as in a name)",
+       "id": "pf72c4086f652",
+       "jyutping": "hong1"
+      }
+     ],
+     "title": "Rounded vs not"
+    }
+   ],
+   "steps": [
+    "For yu, say \"ee\" and then round your lips as if you were about to whistle, without moving your tongue.",
+    "For eoi, start with a rounded mid vowel, like the vowel in \"her\" with lips slightly rounded, and glide to \"ee\".",
+    "For oe (as in **hoe1** (boot) and **goeng1** (ginger)), make a rounded vowel, similar to French \"peu\" or German \"schön\". Say \"eh\" and round the lips.",
+    "Feel the lips; if they are spread, the vowel will drift to ordinary \"ee\" or \"eh\".",
+    "Check yourself with a mirror."
+   ],
+   "tagline": "Say \"ee\" with your lips pushed forward.",
+   "target": "yu eoi oe eo",
+   "title": "Rounded vowels: yu, eoi, oe"
+  },
+  {
+   "id": "syllabic-m-ng",
+   "misleads": "English has no words without a vowel. You may want to say \"um\" or \"ung\". Instead, keep it a pure hum. Don't confuse **m4** (not) with **maa1** (mum).",
+   "sections": [
+    {
+     "kind": "ex",
+     "phrases": [
+      {
+       "chinese": "唔",
+       "english": "not",
+       "id": "p109a459e898f",
+       "jyutping": "m4"
+      },
+      {
+       "chinese": "唔該",
+       "english": "thanks, please",
+       "id": "p9dfd0a67a5f5",
+       "jyutping": "m4 goi1"
+      },
+      {
+       "chinese": "五",
+       "english": "five",
+       "id": "p7bb8a6fd597d",
+       "jyutping": "ng5"
+      },
+      {
+       "chinese": "午飯",
+       "english": "lunch",
+       "id": "pda2c22ad2a23",
+       "jyutping": "ng5 faan6"
+      },
+      {
+       "chinese": "吳",
+       "english": "Ng (surname)",
+       "id": "p1aada908bb5a",
+       "jyutping": "ng4"
+      }
+     ],
+     "title": "Practice words"
+    },
+    {
+     "kind": "pairs",
+     "phrases": [
+      {
+       "chinese": "唔",
+       "english": "not",
+       "id": "p109a459e898f",
+       "jyutping": "m4"
+      },
+      {
+       "chinese": "無",
+       "english": "none",
+       "id": "p98de46bde8d3",
+       "jyutping": "mou4"
+      },
+      {
+       "chinese": "五",
+       "english": "five",
+       "id": "p7bb8a6fd597d",
+       "jyutping": "ng5"
+      },
+      {
+       "chinese": "我",
+       "english": "I, me",
+       "id": "pd2ec17ab17d4",
+       "jyutping": "ngo5"
+      }
+     ],
+     "title": "Hum vs vowel"
+    }
+   ],
+   "steps": [
+    "For m4, close your lips and hum on a low pitch. It is a whole syllable: don't add a vowel.",
+    "For ng, press the back of your tongue up as for the ng- start and hum.",
+    "Hold the hum long enough to carry the tone: **m4** (not) is low, **ng5** (five) is low rising.",
+    "Release and move into the next syllable: **m4 goi1** (thanks)."
+   ],
+   "tagline": "A whole word made of a hum.",
+   "target": "m ng",
+   "title": "Syllabic m and ng"
+  },
+  {
+   "id": "j-is-y",
+   "misleads": "English readers see \"j\" and say \"jay\". In Jyutping, j is just \"y\". And Jyutping z is what English readers call \"j\" or \"ch\".",
+   "sections": [
+    {
+     "kind": "ex",
+     "phrases": [
+      {
+       "chinese": "夜",
+       "english": "night",
+       "id": "pc7174b739f94",
+       "jyutping": "je6"
+      },
+      {
+       "chinese": "有",
+       "english": "to have",
+       "id": "pcdefc7da64e3",
+       "jyutping": "jau5"
+      },
+      {
+       "chinese": "魚",
+       "english": "fish",
+       "id": "p7f70c808feb5",
+       "jyutping": "jyu4"
+      },
+      {
+       "chinese": "一",
+       "english": "one",
+       "id": "pf366d370501b",
+       "jyutping": "jat1"
+      }
+     ],
+     "title": "Practice words"
+    },
+    {
+     "kind": "pairs",
+     "phrases": [
+      {
+       "chinese": "夜",
+       "english": "night",
+       "id": "pc7174b739f94",
+       "jyutping": "je6"
+      },
+      {
+       "chinese": "謝",
+       "english": "to thank",
+       "id": "pef862ab40b01",
+       "jyutping": "ze6"
+      },
+      {
+       "chinese": "有",
+       "english": "to have",
+       "id": "pcdefc7da64e3",
+       "jyutping": "jau5"
+      },
+      {
+       "chinese": "走",
+       "english": "to leave",
+       "id": "p3e0e54413b84",
+       "jyutping": "zau2"
+      },
+      {
+       "chinese": "衣",
+       "english": "clothes",
+       "id": "p42b2dac6d123",
+       "jyutping": "ji1"
+      },
+      {
+       "chinese": "知",
+       "english": "to know",
+       "id": "p5329c049d49c",
+       "jyutping": "zi1"
+      }
+     ],
+     "title": "j vs z"
+    }
+   ],
+   "steps": [
+    "Say the \"y\" of \"yes\".",
+    "Put it in front of any vowel: **je6** (night).",
+    "Don't add a \"j\" sound like \"jam\". Keep it a gentle glide.",
+    "Contrast it with z, which is a stop with a hiss."
+   ],
+   "tagline": "The letter j says \"y\" in Jyutping.",
+   "target": "j",
+   "title": "Jyutping j is English y"
+  },
+  {
+   "id": "lazy-sounds",
+   "misleads": "You may find that you already do some of these without noticing. They are common and not wrong, only informal. The traditional label **laan5 jam1** (lazy sounds) is a bit unkind; treat them as normal variation.",
+   "sections": [
+    {
+     "kind": "ex",
+     "phrases": [
+      {
+       "chinese": "你",
+       "english": "you",
+       "id": "pd5000eb950ff",
+       "jyutping": "nei5"
+      },
+      {
+       "chinese": "我",
+       "english": "I, me",
+       "id": "pd2ec17ab17d4",
+       "jyutping": "ngo5"
+      },
+      {
+       "chinese": "國",
+       "english": "country",
+       "id": "pebb5bf3afbdb",
+       "jyutping": "gwok3"
+      },
+      {
+       "chinese": "生",
+       "english": "to be born, raw",
+       "id": "pcb6b1f191a8d",
+       "jyutping": "saang1"
+      },
+      {
+       "chinese": "食",
+       "english": "to eat",
+       "id": "p7ebab544b58a",
+       "jyutping": "sik6"
+      }
+     ],
+     "title": "Practice words"
+    },
+    {
+     "kind": "pairs",
+     "phrases": [
+      {
+       "chinese": "你",
+       "english": "you (full)",
+       "id": "pd5000eb950ff",
+       "jyutping": "nei5"
+      },
+      {
+       "chinese": "你",
+       "english": "you (lazy)",
+       "id": "p5fa963ae8ff3",
+       "jyutping": "lei5"
+      },
+      {
+       "chinese": "我",
+       "english": "I, me (full)",
+       "id": "pd2ec17ab17d4",
+       "jyutping": "ngo5"
+      },
+      {
+       "chinese": "我",
+       "english": "I, me (lazy)",
+       "id": "p882817be88cd",
+       "jyutping": "o5"
+      },
+      {
+       "chinese": "國",
+       "english": "country (full)",
+       "id": "pebb5bf3afbdb",
+       "jyutping": "gwok3"
+      },
+      {
+       "chinese": "國",
+       "english": "country (lazy)",
+       "id": "p2faef2bdc6ee",
+       "jyutping": "gok3"
+      }
+     ],
+     "title": "Full vs lazy"
+    }
+   ],
+   "steps": [
+    "Learn to recognise them: n- becoming l-, a dropped ng-, gw- becoming g- before o, -ng becoming -n, and -k becoming -t.",
+    "Listen for them in family speech and note who uses which.",
+    "Say the full forms yourself until you can hear the difference.",
+    "Don't try to imitate the shortcuts. You will pick them up if you need them."
+   ],
+   "tagline": "Common shortcuts in fast speech.",
+   "target": "n l ng gw",
+   "title": "Lazy sounds (recognise, don't copy)"
+  }
+ ],
+ "tones": {
+  "checked": {
+   "kind": "ex",
+   "phrases": [
+    {
+     "chinese": "屋",
+     "english": "house",
+     "id": "pd9c13fcb3119",
+     "jyutping": "uk1"
+    },
+    {
+     "chinese": "七",
+     "english": "seven",
+     "id": "pcce4524dce8f",
+     "jyutping": "cat1"
+    },
+    {
+     "chinese": "客",
+     "english": "guest",
+     "id": "pb34d625215b4",
+     "jyutping": "haak3"
+    },
+    {
+     "chinese": "鴨",
+     "english": "duck",
+     "id": "p58c01ecc5892",
+     "jyutping": "aap3"
+    },
+    {
+     "chinese": "食",
+     "english": "to eat",
+     "id": "p7ebab544b58a",
+     "jyutping": "sik6"
+    },
+    {
+     "chinese": "十",
+     "english": "ten",
+     "id": "p6e389b5fbff7",
+     "jyutping": "sap6"
+    }
+   ],
+   "title": "staccato"
+  },
+  "ladders": [
+   {
+    "kind": "ex",
+    "phrases": [
+     {
+      "chinese": "詩",
+      "english": "poem",
+      "id": "pee08f1a34be5",
+      "jyutping": "si1"
+     },
+     {
+      "chinese": "史",
+      "english": "history",
+      "id": "p583bf8d14067",
+      "jyutping": "si2"
+     },
+     {
+      "chinese": "試",
+      "english": "to try",
+      "id": "p8cc815705b67",
+      "jyutping": "si3"
+     },
+     {
+      "chinese": "時",
+      "english": "time",
+      "id": "p5493fc98f0b7",
+      "jyutping": "si4"
+     },
+     {
+      "chinese": "市",
+      "english": "market",
+      "id": "p1644179abbcb",
+      "jyutping": "si5"
+     },
+     {
+      "chinese": "事",
+      "english": "matter, thing",
+      "id": "p01c3ac96378a",
+      "jyutping": "si6"
+     }
+    ],
+    "title": "si"
+   },
+   {
+    "kind": "ex",
+    "phrases": [
+     {
+      "chinese": "夫",
+      "english": "husband",
+      "id": "pfb924ef3c288",
+      "jyutping": "fu1"
+     },
+     {
+      "chinese": "苦",
+      "english": "bitter",
+      "id": "p8da83be17c52",
+      "jyutping": "fu2"
+     },
+     {
+      "chinese": "褲",
+      "english": "trousers",
+      "id": "pc7586c663c50",
+      "jyutping": "fu3"
+     },
+     {
+      "chinese": "扶",
+      "english": "to support",
+      "id": "p859503d09f36",
+      "jyutping": "fu4"
+     },
+     {
+      "chinese": "婦",
+      "english": "woman, wife",
+      "id": "p2505c3757f77",
+      "jyutping": "fu5"
+     },
+     {
+      "chinese": "父",
+      "english": "father",
+      "id": "p53827fd462e6",
+      "jyutping": "fu6"
+     }
+    ],
+    "title": "fu"
+   },
+   {
+    "kind": "ex",
+    "phrases": [
+     {
+      "chinese": "衣",
+      "english": "clothes",
+      "id": "p42b2dac6d123",
+      "jyutping": "ji1"
+     },
+     {
+      "chinese": "椅",
+      "english": "chair",
+      "id": "p799fa6a2d209",
+      "jyutping": "ji2"
+     },
+     {
+      "chinese": "意",
+      "english": "meaning",
+      "id": "p07d5e440b629",
+      "jyutping": "ji3"
+     },
+     {
+      "chinese": "移",
+      "english": "to move",
+      "id": "p90cb1de8b5a8",
+      "jyutping": "ji4"
+     },
+     {
+      "chinese": "耳",
+      "english": "ear",
+      "id": "p12c3a2dfe8f2",
+      "jyutping": "ji5"
+     },
+     {
+      "chinese": "二",
+      "english": "two",
+      "id": "p77d9a6d061c1",
+      "jyutping": "ji6"
+     }
+    ],
+    "title": "ji"
+   },
+   {
+    "kind": "ex",
+    "phrases": [
+     {
+      "chinese": "些",
+      "english": "a bit",
+      "id": "pdcb204b97f54",
+      "jyutping": "se1"
+     },
+     {
+      "chinese": "寫",
+      "english": "to write",
+      "id": "p919bd08482c6",
+      "jyutping": "se2"
+     },
+     {
+      "chinese": "瀉",
+      "english": "to have diarrhoea",
+      "id": "p065e64a3e426",
+      "jyutping": "se3"
+     },
+     {
+      "chinese": "蛇",
+      "english": "snake",
+      "id": "p54dffe9d6bed",
+      "jyutping": "se4"
+     },
+     {
+      "chinese": "社",
+      "english": "society",
+      "id": "pb5ba0be15375",
+      "jyutping": "se5"
+     },
+     {
+      "chinese": "射",
+      "english": "to shoot",
+      "id": "p4765445fa3a9",
+      "jyutping": "se6"
+     }
+    ],
+    "title": "se"
+   },
+   {
+    "kind": "ex",
+    "phrases": [
+     {
+      "chinese": "分",
+      "english": "minute",
+      "id": "p8926b3a88a23",
+      "jyutping": "fan1"
+     },
+     {
+      "chinese": "粉",
+      "english": "flour, powder",
+      "id": "pea26df8e42da",
+      "jyutping": "fan2"
+     },
+     {
+      "chinese": "瞓",
+      "english": "to sleep",
+      "id": "pbaa7917518a9",
+      "jyutping": "fan3"
+     },
+     {
+      "chinese": "墳",
+      "english": "grave",
+      "id": "p7981b7b62a59",
+      "jyutping": "fan4"
+     },
+     {
+      "chinese": "憤",
+      "english": "anger",
+      "id": "p50c533aaa710",
+      "jyutping": "fan5"
+     },
+     {
+      "chinese": "份",
+      "english": "portion",
+      "id": "p8319fee34210",
+      "jyutping": "fan6"
+     }
+    ],
+    "title": "fan"
+   }
+  ],
+  "melodies": [
+   {
+    "kind": "ex",
+    "phrases": [
+     {
+      "chinese": "多謝",
+      "english": "thank you",
+      "id": "pf409924f2b2c",
+      "jyutping": "do1 ze6"
+     },
+     {
+      "chinese": "豬肉",
+      "english": "pork",
+      "id": "p2bc55e207656",
+      "jyutping": "zyu1 juk6"
+     }
+    ],
+    "title": "1-6"
+   },
+   {
+    "kind": "ex",
+    "phrases": [
+     {
+      "chinese": "唔該",
+      "english": "thanks, please",
+      "id": "p9dfd0a67a5f5",
+      "jyutping": "m4 goi1"
+     },
+     {
+      "chinese": "媽媽",
+      "english": "mum",
+      "id": "p0f72f756d820",
+      "jyutping": "maa4 maa1"
+     },
+     {
+      "chinese": "爸爸",
+      "english": "dad",
+      "id": "p69b4826ee235",
+      "jyutping": "baa4 baa1"
+     }
+    ],
+    "title": "4-1"
+   },
+   {
+    "kind": "ex",
+    "phrases": [
+     {
+      "chinese": "好食",
+      "english": "tasty",
+      "id": "p9b327bbce61c",
+      "jyutping": "hou2 sik6"
+     },
+     {
+      "chinese": "好味",
+      "english": "delicious",
+      "id": "pac422f7da73d",
+      "jyutping": "hou2 mei6"
+     },
+     {
+      "chinese": "煮飯",
+      "english": "to cook rice",
+      "id": "p8597f751c972",
+      "jyutping": "zyu2 faan6"
+     }
+    ],
+    "title": "2-6"
+   },
+   {
+    "kind": "ex",
+    "phrases": [
+     {
+      "chinese": "外母",
+      "english": "mother-in-law (wife's mother)",
+      "id": "p8d6c2c43fb10",
+      "jyutping": "ngoi6 mou2"
+     },
+     {
+      "chinese": "外父",
+      "english": "father-in-law (wife's father)",
+      "id": "p700837f2e986",
+      "jyutping": "ngoi6 fu2"
+     },
+     {
+      "chinese": "飯碗",
+      "english": "rice bowl",
+      "id": "p2c3bc51f4fd5",
+      "jyutping": "faan6 wun2"
+     }
+    ],
+    "title": "6-2"
+   }
+  ],
+  "pairs": [
+   {
+    "kind": "pairs",
+    "phrases": [
+     {
+      "chinese": "買",
+      "english": "to buy",
+      "id": "p46f9ea0785c4",
+      "jyutping": "maai5"
+     },
+     {
+      "chinese": "賣",
+      "english": "to sell",
+      "id": "p5f52f96ac588",
+      "jyutping": "maai6"
+     }
+    ],
+    "title": "Buy and sell"
+   },
+   {
+    "kind": "pairs",
+    "phrases": [
+     {
+      "chinese": "湯",
+      "english": "soup",
+      "id": "p820f721ba276",
+      "jyutping": "tong1"
+     },
+     {
+      "chinese": "糖",
+      "english": "sugar, sweets",
+      "id": "p1be4bb59d115",
+      "jyutping": "tong4"
+     }
+    ],
+    "title": "Soup and sweets"
+   },
+   {
+    "kind": "pairs",
+    "phrases": [
+     {
+      "chinese": "飯",
+      "english": "rice, a meal",
+      "id": "p3f081d1ec70b",
+      "jyutping": "faan6"
+     },
+     {
+      "chinese": "返",
+      "english": "to return, go back to",
+      "id": "p3ac2879a381b",
+      "jyutping": "faan1"
+     }
+    ],
+    "title": "Rice and return"
+   },
+   {
+    "kind": "pairs",
+    "phrases": [
+     {
+      "chinese": "四",
+      "english": "four",
+      "id": "p7c1e102087b4",
+      "jyutping": "sei3"
+     },
+     {
+      "chinese": "死",
+      "english": "to die",
+      "id": "p4122852cfbf4",
+      "jyutping": "sei2"
+     }
+    ],
+    "title": "Four and dead"
+   },
+   {
+    "kind": "pairs",
+    "phrases": [
+     {
+      "chinese": "九",
+      "english": "nine",
+      "id": "p072f269e7066",
+      "jyutping": "gau2"
+     },
+     {
+      "chinese": "夠",
+      "english": "enough",
+      "id": "pfa404f581648",
+      "jyutping": "gau3"
+     },
+     {
+      "chinese": "夠",
+      "english": "enough",
+      "id": "pfa404f581648",
+      "jyutping": "gau3"
+     },
+     {
+      "chinese": "舊",
+      "english": "old (things)",
+      "id": "p38ec7f847f14",
+      "jyutping": "gau6"
+     }
+    ],
+    "title": "Nine, enough, old"
+   },
+   {
+    "kind": "pairs",
+    "phrases": [
+     {
+      "chinese": "係",
+      "english": "to be",
+      "id": "p2ffa9c36c9a1",
+      "jyutping": "hai6"
+     },
+     {
+      "chinese": "喺",
+      "english": "to be at",
+      "id": "pb7b31a1ed1eb",
+      "jyutping": "hai2"
+     }
+    ],
+    "title": "Is and at"
+   },
+   {
+    "kind": "pairs",
+    "phrases": [
+     {
+      "chinese": "菜",
+      "english": "vegetables, dish",
+      "id": "pccb864709087",
+      "jyutping": "coi3"
+     },
+     {
+      "chinese": "財",
+      "english": "wealth",
+      "id": "pa3e344f08397",
+      "jyutping": "coi4"
+     }
+    ],
+    "title": "Dish and wealth"
+   }
+  ]
+ },
+ "version": 1
+}
